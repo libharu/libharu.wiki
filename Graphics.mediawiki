@@ -1,0 +1,378 @@
+=Coordinate system=
+
+In the default coordinate system of PDF, shown below, the lower-left corner is at coordinates (0, 0), and the upper-right corner is at coordinates (width, height). 
+The default resolution is 72dpi.
+
+http://libharu.org/figures/figure3.png
+
+<br>
+An application can change the coordinate system by invoking HPDF_Page_Concat (). 
+For example, if an application invokes HPDF_Page_Concat (page, 0.5, 0, 0, 0.5, 100, 100) in the default state, 
+the coordinate system shown above is transformed to the new system shown in the figure below.
+
+http://libharu.org/figures/figure4.png
+
+=Graphics mode=
+In libHaru, each page object maintains a flag named "graphics mode". 
+The graphics mode corresponds to the graphics-object of the PDF specification. 
+
+The graphics mode is changed by invoking particular functions.
+The functions that can be invoked are decided by the value of the graphics mode.
+
+The following figure shows the relationships of the graphics mode.
+
+http://libharu.org/figures/figure6.png
+
+=Path Painting=
+
+A path is composed of straight and curved line segments. Paths define shapes and regions.
+
+Vector graphics are drawn by the following steps:
+
+# Set graphics states (such as line-width, dash-pattern, color...) using "Graphics State Operators" or "Color Operators".
+# Start new path using HPDF_Page_MoveTo(), HPDF_Page_Rectangle(), HPDF_Page_Arc(), or HPDF_Page_Circle().
+# Append to path using "Path Construction Operators". 
+# Stroke or paint the path using "Path Painting Operators".
+
+==List of Graphics State Operators==
+# HPDF_Page_Concat
+# HPDF_Page_SetDash
+# HPDF_Page_SetFlat
+# HPDF_Page_SetLineCap
+# HPDF_Page_SetLineJoin
+# HPDF_Page_SetLineWidth
+# HPDF_Page_SetMiterLimit
+
+==List of Color Operators==
+# HPDF_Page_SetCMYKFill
+# HPDF_Page_SetCMYKStroke
+# HPDF_Page_SetGrayFill
+# HPDF_Page_SetGrayStroke
+# HPDF_Page_SetRGBFill
+# HPDF_Page_SetRGBStroke
+
+==List of Path Construction Operators==
+# [[Documentation/API/Graphics#HPDF_Page_Arc()|HPDF_Page_Arc()]]
+# [[Documentation/API/Graphics#HPDF_Page_Circle()|HPDF_Page_Circle()]]
+# [[Documentation/API/Graphics#HPDF_Page_CurveTo()|HPDF_Page_CurveTo()]]
+# [[Documentation/API/Graphics#HPDF_Page_CurveTo2()|HPDF_Page_CurveTo2()]]
+# [[Documentation/API/Graphics#HPDF_Page_CurveTo3()|HPDF_Page_CurveTo3()]]
+# [[Documentation/API/Graphics#HPDF_Page_LineTo()|HPDF_Page_LineTo()]]
+# [[Documentation/API/Graphics#HPDF_Page_MoveTo()|HPDF_Page_MoveTo()]]
+# [[Documentation/API/Graphics#HPDF_Page_Rectangle()|HPDF_Page_Rectangle()]]
+
+==List of Path Painting Operators==
+# HPDF_Page_ClosePathFillStroke
+# HPDF_Page_ClosePathEofillStroke
+# HPDF_Page_ClosePathStroke
+# HPDF_Page_Eofill
+# HPDF_Page_EofillStroke
+# HPDF_Page_EndPath
+# HPDF_Page_Fill
+# HPDF_Page_FillStroke
+# HPDF_Page_Stroke
+
+=Text Showing=
+
+Text is drawn by the following steps:
+
+# Start drawing text by invoking HPDF_Page_BeginText().
+# Set text states (such as font, filling-color...) using "Text State Operators" or "Color Operators". At least HPDF_Page_SetFontAndSize() must be invoked once before invoking "Text Showing Operators".
+# Set text positioning by invoking "Text Positioning Operators".
+# Show text by invoking "Text Showing Operators".
+# Repeat steps 2 to 4 if necessary. 
+# Finish drawing text by invoking HPDF_Page_EndText().
+
+The figure below explains text positioning (needs more explanation).
+
+http://libharu.org/figures/figure5.png
+
+==List of Text State Operator==
+# HPDF_Page_SetCharSpace
+# HPDF_Page_SetFontAndSize
+# HPDF_Page_SetHorizontalScalling
+# HPDF_Page_SetTextLeading
+# HPDF_Page_SetTextRenderingMode
+# HPDF_Page_SetTextRise
+# HPDF_Page_SetWordSpace
+
+==List of Text Positioning Operators==
+# HPDF_Page_MoveTextPos
+# HPDF_Page_MoveTextPos2
+# HPDF_Page_SetTextMatrix
+
+==List of Text Showing Operators==
+# HPDF_Page_ShowText
+# HPDF_Page_ShowTextNextLine
+# HPDF_Page_ShowTextNextLineEx
+# HPDF_Page_TextOut
+# HPDF_Page_TextRect
+
+=Colors=
+Colors are specified using three real numbers (ie ones with a decimal point) in the form R G B where each number defines the amount of red (R), green (G) and blue (B) in a color. The valid numbers are from 0.0 to 1.0 inclusive.
+
+Below is a table showing 216 example colors and their real notations:
+{|
+| style="background-color: rgb(0, 0, 0);" | 0.0, 0.0, 0.0
+| style="background-color: rgb(0, 0, 51);" | 0.0, 0.0, 0.2
+| style="background-color: rgb(0, 0, 102);" | 0.0, 0.0, 0.4
+| style="background-color: rgb(0, 0, 153);" | 0.0, 0.0, 0.6
+| style="background-color: rgb(0, 0, 204);" | 0.0, 0.0, 0.8
+| style="background-color: rgb(0, 0, 255);" | 0.0, 0.0, 1.0
+|-
+| style="background-color: rgb(0, 51, 0);" | 0.0, 0.2, 0.0
+| style="background-color: rgb(0, 51, 51);" | 0.0, 0.2, 0.2
+| style="background-color: rgb(0, 51, 102);" | 0.0, 0.2, 0.4
+| style="background-color: rgb(0, 51, 153);" | 0.0, 0.2, 0.6
+| style="background-color: rgb(0, 51, 204);" | 0.0, 0.2, 0.8
+| style="background-color: rgb(0, 51, 255);" | 0.0, 0.2, 1.0
+|-
+| style="background-color: rgb(0, 102, 0);" | 0.0, 0.4, 0.0
+| style="background-color: rgb(0, 102, 51);" | 0.0, 0.4, 0.2
+| style="background-color: rgb(0, 102, 102);" | 0.0, 0.4, 0.4
+| style="background-color: rgb(0, 102, 153);" | 0.0, 0.4, 0.6
+| style="background-color: rgb(0, 102, 204);" | 0.0, 0.4, 0.8
+| style="background-color: rgb(0, 102, 255);" | 0.0, 0.4, 1.0
+|-
+| style="background-color: rgb(0, 153, 0);" | 0.0, 0.6, 0.0
+| style="background-color: rgb(0, 153, 51);" | 0.0, 0.6, 0.2
+| style="background-color: rgb(0, 153, 102);" | 0.0, 0.6, 0.4
+| style="background-color: rgb(0, 153, 153);" | 0.0, 0.6, 0.6
+| style="background-color: rgb(0, 153, 204);" | 0.0, 0.6, 0.8
+| style="background-color: rgb(0, 153, 255);" | 0.0, 0.6, 1.0
+|-
+| style="background-color: rgb(0, 204, 0);" | 0.0, 0.8, 0.0
+| style="background-color: rgb(0, 204, 51);" | 0.0, 0.8, 0.2
+| style="background-color: rgb(0, 204, 102);" | 0.0, 0.8, 0.4
+| style="background-color: rgb(0, 204, 153);" | 0.0, 0.8, 0.6
+| style="background-color: rgb(0, 204, 204);" | 0.0, 0.8, 0.8
+| style="background-color: rgb(0, 204, 255);" | 0.0, 0.8, 1.0
+|-
+| style="background-color: rgb(0, 255, 0);" | 0.0, 1.0, 0.0
+| style="background-color: rgb(0, 255, 51);" | 0.0, 1.0, 0.2
+| style="background-color: rgb(0, 255, 102);" | 0.0, 1.0, 0.4
+| style="background-color: rgb(0, 255, 153);" | 0.0, 1.0, 0.6
+| style="background-color: rgb(0, 255, 204);" | 0.0, 1.0, 0.8
+| style="background-color: rgb(0, 255, 255);" | 0.0, 1.0, 1.0
+|-
+| style="background-color: rgb(51, 0, 0);" | 0.2, 0.0, 0.0
+| style="background-color: rgb(51, 0, 51);" | 0.2, 0.0, 0.2
+| style="background-color: rgb(51, 0, 102);" | 0.2, 0.0, 0.4
+| style="background-color: rgb(51, 0, 153);" | 0.2, 0.0, 0.6
+| style="background-color: rgb(51, 0, 204);" | 0.2, 0.0, 0.8
+| style="background-color: rgb(51, 0, 255);" | 0.2, 0.0, 1.0
+|-
+| style="background-color: rgb(51, 51, 0);" | 0.2, 0.2, 0.0
+| style="background-color: rgb(51, 51, 51);" | 0.2, 0.2, 0.2
+| style="background-color: rgb(51, 51, 102);" | 0.2, 0.2, 0.4
+| style="background-color: rgb(51, 51, 153);" | 0.2, 0.2, 0.6
+| style="background-color: rgb(51, 51, 204);" | 0.2, 0.2, 0.8
+| style="background-color: rgb(51, 51, 255);" | 0.2, 0.2, 1.0
+|-
+| style="background-color: rgb(51, 102, 0);" | 0.2, 0.4, 0.0
+| style="background-color: rgb(51, 102, 51);" | 0.2, 0.4, 0.2
+| style="background-color: rgb(51, 102, 102);" | 0.2, 0.4, 0.4
+| style="background-color: rgb(51, 102, 153);" | 0.2, 0.4, 0.6
+| style="background-color: rgb(51, 102, 204);" | 0.2, 0.4, 0.8
+| style="background-color: rgb(51, 102, 255);" | 0.2, 0.4, 1.0
+|-
+| style="background-color: rgb(51, 153, 0);" | 0.2, 0.6, 0.0
+| style="background-color: rgb(51, 153, 51);" | 0.2, 0.6, 0.2
+| style="background-color: rgb(51, 153, 102);" | 0.2, 0.6, 0.4
+| style="background-color: rgb(51, 153, 153);" | 0.2, 0.6, 0.6
+| style="background-color: rgb(51, 153, 204);" | 0.2, 0.6, 0.8
+| style="background-color: rgb(51, 153, 255);" | 0.2, 0.6, 1.0
+|-
+| style="background-color: rgb(51, 204, 0);" | 0.2, 0.8, 0.0
+| style="background-color: rgb(51, 204, 51);" | 0.2, 0.8, 0.2
+| style="background-color: rgb(51, 204, 102);" | 0.2, 0.8, 0.4
+| style="background-color: rgb(51, 204, 153);" | 0.2, 0.8, 0.6
+| style="background-color: rgb(51, 204, 204);" | 0.2, 0.8, 0.8
+| style="background-color: rgb(51, 204, 255);" | 0.2, 0.8, 1.0
+|-
+| style="background-color: rgb(51, 255, 0);" | 0.2, 1.0, 0.0
+| style="background-color: rgb(51, 255, 51);" | 0.2, 1.0, 0.2
+| style="background-color: rgb(51, 255, 102);" | 0.2, 1.0, 0.4
+| style="background-color: rgb(51, 255, 153);" | 0.2, 1.0, 0.6
+| style="background-color: rgb(51, 255, 204);" | 0.2, 1.0, 0.8
+| style="background-color: rgb(51, 255, 255);" | 0.2, 1.0, 1.0
+|-
+| style="background-color: rgb(102, 0, 0);" | 0.4, 0.0, 0.0
+| style="background-color: rgb(102, 0, 51);" | 0.4, 0.0, 0.2
+| style="background-color: rgb(102, 0, 102);" | 0.4, 0.0, 0.4
+| style="background-color: rgb(102, 0, 153);" | 0.4, 0.0, 0.6
+| style="background-color: rgb(102, 0, 204);" | 0.4, 0.0, 0.8
+| style="background-color: rgb(102, 0, 255);" | 0.4, 0.0, 1.0
+|-
+| style="background-color: rgb(102, 51, 0);" | 0.4, 0.2, 0.0
+| style="background-color: rgb(102, 51, 51);" | 0.4, 0.2, 0.2
+| style="background-color: rgb(102, 51, 102);" | 0.4, 0.2, 0.4
+| style="background-color: rgb(102, 51, 153);" | 0.4, 0.2, 0.6
+| style="background-color: rgb(102, 51, 204);" | 0.4, 0.2, 0.8
+| style="background-color: rgb(102, 51, 255);" | 0.4, 0.2, 1.0
+|-
+| style="background-color: rgb(102, 102, 0);" | 0.4, 0.4, 0.0
+| style="background-color: rgb(102, 102, 51);" | 0.4, 0.4, 0.2
+| style="background-color: rgb(102, 102, 102);" | 0.4, 0.4, 0.4
+| style="background-color: rgb(102, 102, 153);" | 0.4, 0.4, 0.6
+| style="background-color: rgb(102, 102, 204);" | 0.4, 0.4, 0.8
+| style="background-color: rgb(102, 102, 255);" | 0.4, 0.4, 1.0
+|-
+| style="background-color: rgb(102, 153, 0);" | 0.4, 0.6, 0.0
+| style="background-color: rgb(102, 153, 51);" | 0.4, 0.6, 0.2
+| style="background-color: rgb(102, 153, 102);" | 0.4, 0.6, 0.4
+| style="background-color: rgb(102, 153, 153);" | 0.4, 0.6, 0.6
+| style="background-color: rgb(102, 153, 204);" | 0.4, 0.6, 0.8
+| style="background-color: rgb(102, 153, 255);" | 0.4, 0.6, 1.0
+|-
+| style="background-color: rgb(102, 204, 0);" | 0.4, 0.8, 0.0
+| style="background-color: rgb(102, 204, 51);" | 0.4, 0.8, 0.2
+| style="background-color: rgb(102, 204, 102);" | 0.4, 0.8, 0.4
+| style="background-color: rgb(102, 204, 153);" | 0.4, 0.8, 0.6
+| style="background-color: rgb(102, 204, 204);" | 0.4, 0.8, 0.8
+| style="background-color: rgb(102, 204, 255);" | 0.4, 0.8, 1.0
+|-
+| style="background-color: rgb(102, 255, 0);" | 0.4, 1.0, 0.0
+| style="background-color: rgb(102, 255, 51);" | 0.4, 1.0, 0.2
+| style="background-color: rgb(102, 255, 102);" | 0.4, 1.0, 0.4
+| style="background-color: rgb(102, 255, 153);" | 0.4, 1.0, 0.6
+| style="background-color: rgb(102, 255, 204);" | 0.4, 1.0, 0.8
+| style="background-color: rgb(102, 255, 255);" | 0.4, 1.0, 1.0
+|-
+| style="background-color: rgb(153, 0, 0);" | 0.6, 0.0, 0.0
+| style="background-color: rgb(153, 0, 51);" | 0.6, 0.0, 0.2
+| style="background-color: rgb(153, 0, 102);" | 0.6, 0.0, 0.4
+| style="background-color: rgb(153, 0, 153);" | 0.6, 0.0, 0.6
+| style="background-color: rgb(153, 0, 204);" | 0.6, 0.0, 0.8
+| style="background-color: rgb(153, 0, 255);" | 0.6, 0.0, 1.0
+|-
+| style="background-color: rgb(153, 51, 0);" | 0.6, 0.2, 0.0
+| style="background-color: rgb(153, 51, 51);" | 0.6, 0.2, 0.2
+| style="background-color: rgb(153, 51, 102);" | 0.6, 0.2, 0.4
+| style="background-color: rgb(153, 51, 153);" | 0.6, 0.2, 0.6
+| style="background-color: rgb(153, 51, 204);" | 0.6, 0.2, 0.8
+| style="background-color: rgb(153, 51, 255);" | 0.6, 0.2, 1.0
+|-
+| style="background-color: rgb(153, 102, 0);" | 0.6, 0.4, 0.0
+| style="background-color: rgb(153, 102, 51);" | 0.6, 0.4, 0.2
+| style="background-color: rgb(153, 102, 102);" | 0.6, 0.4, 0.4
+| style="background-color: rgb(153, 102, 153);" | 0.6, 0.4, 0.6
+| style="background-color: rgb(153, 102, 204);" | 0.6, 0.4, 0.8
+| style="background-color: rgb(153, 102, 255);" | 0.6, 0.4, 1.0
+|-
+| style="background-color: rgb(153, 153, 0);" | 0.6, 0.6, 0.0
+| style="background-color: rgb(153, 153, 51);" | 0.6, 0.6, 0.2
+| style="background-color: rgb(153, 153, 102);" | 0.6, 0.6, 0.4
+| style="background-color: rgb(153, 153, 153);" | 0.6, 0.6, 0.6
+| style="background-color: rgb(153, 153, 204);" | 0.6, 0.6, 0.8
+| style="background-color: rgb(153, 153, 255);" | 0.6, 0.6, 1.0
+|-
+| style="background-color: rgb(153, 204, 0);" | 0.6, 0.8, 0.0
+| style="background-color: rgb(153, 204, 51);" | 0.6, 0.8, 0.2
+| style="background-color: rgb(153, 204, 102);" | 0.6, 0.8, 0.4
+| style="background-color: rgb(153, 204, 153);" | 0.6, 0.8, 0.6
+| style="background-color: rgb(153, 204, 204);" | 0.6, 0.8, 0.8
+| style="background-color: rgb(153, 204, 255);" | 0.6, 0.8, 1.0
+|-
+| style="background-color: rgb(153, 255, 0);" | 0.6, 1.0, 0.0
+| style="background-color: rgb(153, 255, 51);" | 0.6, 1.0, 0.2
+| style="background-color: rgb(153, 255, 102);" | 0.6, 1.0, 0.4
+| style="background-color: rgb(153, 255, 153);" | 0.6, 1.0, 0.6
+| style="background-color: rgb(153, 255, 204);" | 0.6, 1.0, 0.8
+| style="background-color: rgb(153, 255, 255);" | 0.6, 1.0, 1.0
+|-
+| style="background-color: rgb(204, 0, 0);" | 0.8, 0.0, 0.0
+| style="background-color: rgb(204, 0, 51);" | 0.8, 0.0, 0.2
+| style="background-color: rgb(204, 0, 102);" | 0.8, 0.0, 0.4
+| style="background-color: rgb(204, 0, 153);" | 0.8, 0.0, 0.6
+| style="background-color: rgb(204, 0, 204);" | 0.8, 0.0, 0.8
+| style="background-color: rgb(204, 0, 255);" | 0.8, 0.0, 1.0
+|-
+| style="background-color: rgb(204, 51, 0);" | 0.8, 0.2, 0.0
+| style="background-color: rgb(204, 51, 51);" | 0.8, 0.2, 0.2
+| style="background-color: rgb(204, 51, 102);" | 0.8, 0.2, 0.4
+| style="background-color: rgb(204, 51, 153);" | 0.8, 0.2, 0.6
+| style="background-color: rgb(204, 51, 204);" | 0.8, 0.2, 0.8
+| style="background-color: rgb(204, 51, 255);" | 0.8, 0.2, 1.0
+|-
+| style="background-color: rgb(204, 102, 0);" | 0.8, 0.4, 0.0
+| style="background-color: rgb(204, 102, 51);" | 0.8, 0.4, 0.2
+| style="background-color: rgb(204, 102, 102);" | 0.8, 0.4, 0.4
+| style="background-color: rgb(204, 102, 153);" | 0.8, 0.4, 0.6
+| style="background-color: rgb(204, 102, 204);" | 0.8, 0.4, 0.8
+| style="background-color: rgb(204, 102, 255);" | 0.8, 0.4, 1.0
+|-
+| style="background-color: rgb(204, 153, 0);" | 0.8, 0.6, 0.0
+| style="background-color: rgb(204, 153, 51);" | 0.8, 0.6, 0.2
+| style="background-color: rgb(204, 153, 102);" | 0.8, 0.6, 0.4
+| style="background-color: rgb(204, 153, 153);" | 0.8, 0.6, 0.6
+| style="background-color: rgb(204, 153, 204);" | 0.8, 0.6, 0.8
+| style="background-color: rgb(204, 153, 255);" | 0.8, 0.6, 1.0
+|-
+| style="background-color: rgb(204, 204, 0);" | 0.8, 0.8, 0.0
+| style="background-color: rgb(204, 204, 51);" | 0.8, 0.8, 0.2
+| style="background-color: rgb(204, 204, 102);" | 0.8, 0.8, 0.4
+| style="background-color: rgb(204, 204, 153);" | 0.8, 0.8, 0.6
+| style="background-color: rgb(204, 204, 204);" | 0.8, 0.8, 0.8
+| style="background-color: rgb(204, 204, 255);" | 0.8, 0.8, 1.0
+|-
+| style="background-color: rgb(204, 255, 0);" | 0.8, 1.0, 0.0
+| style="background-color: rgb(204, 255, 51);" | 0.8, 1.0, 0.2
+| style="background-color: rgb(204, 255, 102);" | 0.8, 1.0, 0.4
+| style="background-color: rgb(204, 255, 153);" | 0.8, 1.0, 0.6
+| style="background-color: rgb(204, 255, 204);" | 0.8, 1.0, 0.8
+| style="background-color: rgb(204, 255, 255);" | 0.8, 1.0, 1.0
+|-
+| style="background-color: rgb(255, 0, 0);" | 1.0, 0.0, 0.0
+| style="background-color: rgb(255, 0, 51);" | 1.0, 0.0, 0.2
+| style="background-color: rgb(255, 0, 102);" | 1.0, 0.0, 0.4
+| style="background-color: rgb(255, 0, 153);" | 1.0, 0.0, 0.6
+| style="background-color: rgb(255, 0, 204);" | 1.0, 0.0, 0.8
+| style="background-color: rgb(255, 0, 255);" | 1.0, 0.0, 1.0
+|-
+| style="background-color: rgb(255, 51, 0);" | 1.0, 0.2, 0.0
+| style="background-color: rgb(255, 51, 51);" | 1.0, 0.2, 0.2
+| style="background-color: rgb(255, 51, 102);" | 1.0, 0.2, 0.4
+| style="background-color: rgb(255, 51, 153);" | 1.0, 0.2, 0.6
+| style="background-color: rgb(255, 51, 204);" | 1.0, 0.2, 0.8
+| style="background-color: rgb(255, 51, 255);" | 1.0, 0.2, 1.0
+|-
+| style="background-color: rgb(255, 102, 0);" | 1.0, 0.4, 0.0
+| style="background-color: rgb(255, 102, 51);" | 1.0, 0.4, 0.2
+| style="background-color: rgb(255, 102, 102);" | 1.0, 0.4, 0.4
+| style="background-color: rgb(255, 102, 153);" | 1.0, 0.4, 0.6
+| style="background-color: rgb(255, 102, 204);" | 1.0, 0.4, 0.8
+| style="background-color: rgb(255, 102, 255);" | 1.0, 0.4, 1.0
+|-
+| style="background-color: rgb(255, 153, 0);" | 1.0, 0.6, 0.0
+| style="background-color: rgb(255, 153, 51);" | 1.0, 0.6, 0.2
+| style="background-color: rgb(255, 153, 102);" | 1.0, 0.6, 0.4
+| style="background-color: rgb(255, 153, 153);" | 1.0, 0.6, 0.6
+| style="background-color: rgb(255, 153, 204);" | 1.0, 0.6, 0.8
+| style="background-color: rgb(255, 153, 255);" | 1.0, 0.6, 1.0
+|-
+| style="background-color: rgb(255, 204, 0);" | 1.0, 0.8, 0.0
+| style="background-color: rgb(255, 204, 51);" | 1.0, 0.8, 0.2
+| style="background-color: rgb(255, 204, 102);" | 1.0, 0.8, 0.4
+| style="background-color: rgb(255, 204, 153);" | 1.0, 0.8, 0.6
+| style="background-color: rgb(255, 204, 204);" | 1.0, 0.8, 0.8
+| style="background-color: rgb(255, 204, 255);" | 1.0, 0.8, 1.0
+|-
+| style="background-color: rgb(255, 255, 0);" | 1.0, 1.0, 0.0
+| style="background-color: rgb(255, 255, 51);" | 1.0, 1.0, 0.2
+| style="background-color: rgb(255, 255, 102);" | 1.0, 1.0, 0.4
+| style="background-color: rgb(255, 255, 153);" | 1.0, 1.0, 0.6
+| style="background-color: rgb(255, 255, 204);" | 1.0, 1.0, 0.8
+| style="background-color: rgb(255, 255, 255);" | 1.0, 1.0, 1.0
+|}
+
+
+{{note|The above table contains what is known as the "web safe" color palette, it is also known by the following names: browser-safe palette, Netscape palette, 216 color palette, Web palette or 6x6x6 color cube.
+Its purpose was to provide a consistent palette of colors for a wide variety of browsers and operating systems which at the time usually had 256 colors (8-bit).}}
+
+
+The reason that 216 colors were used out of the possible palette of 256 colors is that this allowed an even sampling of color throughout the color space that can be realised on most displays by dividing it up into areas which represent one-sixth of the possible values of all color components of red, green and blue - hence we get a cube which has 6 possible areas of red, 6 of green and 6 of blue which together make up 6x6x6 = 216 combinations.
+
+Today most screens are viewed in True color which uses 24-bits and uses the full range of 256 possible values for each red, green and blue color component which give 256x256x256 = 16777216 colors.
+
+However, this can be quite daunting for non-artists to work with and the web safe palette is a useful starting point when considering color schemes.
