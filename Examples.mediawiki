@@ -1,0 +1,132 @@
+===font_demo.c===
+font_demo.c is a program which shows list of bese14fonts.
+* [http://libharu.org/demo/font_demo.c show source code (c)]
+* [http://libharu.org/demo/font_demo.rb show source code(ruby)]
+* [http://libharu.org/demo/FontDemo.cs show source code(c#)]
+* [http://libharu.org/demo/font_demo.pdf show pdf]
+
+http://libharu.org/figures/font_demo.png
+
+===line_demo.c===
+line_demo.c is a program which shows various line graphics.
+* [http://libharu.org/demo/line_demo.c show source code]
+* [http://libharu.org/demo/line_demo.rb show source code(ruby)]
+* [http://libharu.org/demo/LineDemo.dpr show source code(Delphi/Free Pascal)]
+* [http://libharu.org/demo/LineDemo.cs show source code(c#)]
+* [http://libharu.org/demo/line_demo.pdf show pdf]
+
+http://libharu.org/figures/line_demo.png   
+ 
+===text_demo.c===
+text_demo.c is a program which show various way of text showing. 
+* [http://libharu.org/demo/text_demo.c show source code]
+* [http://libharu.org/demo/TextDemo.cs show source code(c#)]
+* [http://libharu.org/demo/text_demo.pdf show pdf]
+
+http://libharu.org/figures/text_demo.png
+
+===text_demo2.c===
+text_demo2.c is an additional demo program which show various way of text showing. 
+* [http://libharu.org/demo/text_demo2.c show source code]
+* [http://libharu.org/demo/text_demo2.rb show source code(ruby)]
+* [http://libharu.org/demo/text_demo2.pdf show pdf]
+
+http://libharu.org/figures/text_demo2.png
+  
+===png_demo.c, jpeg_demo.c, raw_image_demo.c===
+These demo programs explain how to load a picture.
+
+png_demo.c
+* [http://libharu.org/demo/png_demo.c show source code]
+* [http://libharu.org/demo/png_demo.pdf show pdf]
+jpeg_demo.c
+* [http://libharu.org/demo/jpeg_demo.c show source code]
+* [http://libharu.org/demo/jpeg_demo.pdf show pdf]
+raw_image_demo.c
+* [http://libharu.org/demo/raw_image_demo.c show source code]
+* [http://libharu.org/demo/RawImageDemo.cs show source code(c#)]
+* [http://libharu.org/demo/raw_image_demo.pdf show pdf]
+
+===encoding_list.c===
+encoding_list.c shows the list of characters for various encodings.
+* [http://libharu.org/demo/encoding_list.c show source code]
+* [http://libharu.org/demo/encoding_list.pdf show pdf]
+
+http://libharu.org/figures/encoding_list.png
+
+===encryption.c, permission.c===
+These programs describe how to create an encrypted pdf file.
+
+encryption.c
+* [http://libharu.org/demo/encryption.c show source code]
+* [http://libharu.org/demo/encryption.rb show source code(ruby)]
+* [http://libharu.org/demo/encryption.pdf show pdf] (The user password is "user")
+permission.c
+* [http://libharu.org/demo/permission.c show source code]
+* [http://libharu.org/demo/permission.pdf show pdf]
+
+===arc_demo.c===
+arc_demo is a program which shows how to use arc and circle functions.
+* [http://libharu.org/demo/arc_demo.c show source code]
+* [http://libharu.org/demo/arc_demo.rb show source code(ruby)]
+* [http://libharu.org/demo/arc_demo.pdf show pdf file]
+
+
+===ttfont_demo.c===
+ttfont_demo shows how to load and use TrueType font.
+This program uses the font named Penguin Attack written by Dustin Norlander(http://www.dustismo.com/)
+* [http://libharu.org/demo/ttfont_demo_jp.c show source code]
+* [http://libharu.org/demo/ttfont_demo.rb show source code(ruby)]
+* [http://libharu.org/demo/ttfont_demo.pdf show pdf file]
+
+http://libharu.org/figures/tt_font.png
+
+===text_annotation.c, link_annotation.c===
+These programs describe the way of using text, link and web-link annotations.
+
+text_annotation.c
+* [http://libharu.org/demo/text_annotation.c show source code]
+* [http://libharu.org/demo/text_annotation.pdf show pdf file]
+link_annotation.c
+* [http://libharu.org/demo/link_annotation.c show shource code]
+* [http://libharu.org/demo/link_annotation.pdf show pdf file]
+
+===outline_demo.c===
+outline_demo shows how to use outlines.
+
+* [http://libharu.org/demo/outline_demo.c show source code]
+* [http://libharu.org/demo/OutlineDemo.cs show source code(c#)]
+* [http://libharu.org/demo/outline_demo.pdf show pdf files]
+
+===jpfont_demo.c===
+jpfont_demo shows how to create a pdf-file which uses japanese font.
+* [http://libharu.org/demo/jpfont_demo.c show source code]
+* [http://libharu.org/demo/jpfont_demo.rb show source code(ruby)]
+* [http://libharu.org/demo/JPFontDemo.cs show source code(c#)]
+* [http://libharu.org/demo/jpfont_demo.pdf show pdf files] ([http://www.adobe.com/products/acrobat/acrrasianfontpack.html Asian Font Pack] is required to display this PDF file.)
+
+http://libharu.org/figures/jpfont_demo.png
+
+===image_demo.c===
+image_demo describes how to use special functions for displaying images.
+* [http://libharu.org/demo/image_demo.c show source code]
+* [http://libharu.org/demo/ImageDemo.cs show source code(c#)]
+* [http://libharu.org/demo/image_demo.pdf show pdf file]
+
+http://libharu.org/figures/image_demo.png
+
+===character_map.c===
+charactor_map is a program to create the list of characters for multibyte encodings.
+Usage of this program is "character_map <encoding-name> <font-name>".
+
+For example, type as follows to create list for Korean of KSCms-UHC-HW-H encoding.
+
+./character_map KSCms-UHC-HW-H BatangChe
+* [http://libharu.org/demo/character_map.c show source code]
+
+http://libharu.org/figures/character_map.png
+     
+===grid_sheet.c===
+grid_sheet is a program which uses to design a report. A positioning works becomes easy by overlaying a page with this grid sheet (See text_demo2.c).
+* [http://libharu.org/demo/grid_sheet.c show source code]
+* [http://libharu.org/demo/grid_sheet.pdf show pdf file]
