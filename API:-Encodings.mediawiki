@@ -1,0 +1,113 @@
+==HPDF_Encoder_GetType()==
+<pre>
+HPDF_EncoderType HPDF_Encoder_GetType (HPDF_Encoder encoder);
+</pre>
+
+'''Description'''
+
+HPDF_Encoder_GetType() gets the type of an encoding object.
+
+'''Parameters'''
+
+''encoder'' - The handle of an encoding object.
+
+'''Returns'''
+
+HPDF_Encoder_GetType() returns one of the following values.
+{| cellspacing="0" cellpadding="2" border="1"
+!Value
+!Description
+|-
+|HPDF_ENCODER_TYPE_SINGLE_BYTE
+|This encoder is an encoder for single byte characters.
+|-
+|HPDF_ENCODER_TYPE_DOUBLE_BYTE
+|This encoder is an encoder for multi byte characters.
+|-
+|HPDF_ENCODER_TYPE_UNINITIALIZED
+|This encoder is uninitialized. (May be it is an encoder for multi byte characters.) 
+|-
+|HPDF_ENCODER_UNKNOWN
+|Invalid encoder.
+|}
+
+==HPDF_Encoder_GetByteType()==
+<pre>
+HPDF_ByteType HPDF_Encoder_GetByteType  (HPDF_Encoder    encoder,
+                                         const char     *text,
+                                         HPDF_UINT       index);
+</pre>
+
+'''Description'''
+
+HPDF_Encoder_GetByteType() returns the type of byte in the text at position index. 
+
+'''Parameters'''
+
+''encoder'' - The handle of an encoding object.
+
+'''Returns'''
+
+HPDF_Encoder_GetByteType() returns one of the following values.
+{| cellspacing="0" cellpadding="2" border="1"
+!Value
+!Description
+|-
+|HPDF_BYTE_TYPE_SINGLE
+|Single byte character.
+|-
+|HPDF_BYTE_TYPE_LEAD
+|Lead byte of a double-byte character.
+|-
+|HPDF_BYTE_TYPE_TRIAL
+|Trailing byte of a double-byte character.
+|-
+|HPDF_BYTE_TYPE_UNKNOWN
+|Invalid encoder or cannot judge the byte type.
+|}
+
+==HPDF_Encoder_GetUnicode()==
+<pre>
+HPDF_UNICODE HPDF_Encoder_GetUnicode  (HPDF_Encoder   encoder,
+                                       HPDF_UINT16    code);
+</pre>
+
+'''Description'''
+
+HPDF_Encoder_GetUnicode() converts a specified character code to unicode. 
+
+'''Parameters'''
+
+''encoder'' - The handle of an encoding object.<br>
+''code'' - A character code to convert.
+
+'''Returns'''
+
+HPDF_Encoder_GetUnicode() returns one of the following values.
+
+==HPDF_Encoder_GetWritingMode()==
+<pre>
+HPDF_WritingMode HPDF_Encoder_GetWritingMode (HPDF_Encoder encoder);
+</pre>
+
+'''Description'''
+
+HPDF_Encoder_GetWritingMode() returns the writing mode for the encoding object. 
+
+'''Parameters'''
+
+''encoder'' - The handle of an encoding object.
+
+'''Returns'''
+
+HPDF_Encoder_GetWritingMode() returns one of the following values.
+{| cellspacing="0" cellpadding="2" border="1"
+!Value
+!Description
+|-
+|HPDF_WMODE_HORIZONTAL
+|horizontal writing mode
+|-
+|HPDF_WMODE_VERTICAL
+|vertical writing mode
+|}
