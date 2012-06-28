@@ -1,9 +1,9 @@
 =libHaru Documentation=
 
-# [[Install|Installation instructions]]
-# [[Usage|Using the library]]
-# [[Handles|Internal handles]]
-# [[Error_handling|Error handling]]
+# [[Installation|Installation instructions]]
+# [[Usage examples|Using the library]]
+# [[Internal structures|Internal handles]]
+# [[Error handling|Error handling]]
 # [[Graphics|Graphics]]
 # [[Fonts|Fonts]]
 # [[Encodings|Encodings]]
