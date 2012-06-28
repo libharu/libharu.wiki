@@ -1,1 +1,22 @@
-Welcome to the libharu wiki!
+=libHaru Documentation=
+
+# [[Install|Installation instructions]]
+# [[Usage|Using the library]]
+# [[Handles|Internal handles]]
+# [[Error_handling|Error handling]]
+# [[Graphics|Graphics]]
+# [[Fonts|Fonts]]
+# [[Encodings|Encodings]]
+# [[API|API reference]]
+## [[API: Document|Document Handling]]
+## [[API: Page|Page Handling]]
+## [[API: Graphics|Graphics]]
+## [[API: Fonts|Font Handling]]
+## [[API: Encodings|Encoding]]
+## [[API: Annotation|Annotation]]
+## [[API: Outline|Outline]]
+## [[API: Destination|Destination]]
+## [[API: Image|Image]]
+# [[Examples|Examples]]
+# [[Bindings|Bindings for other programming languages]]
+# [[Links|Useful links]]
