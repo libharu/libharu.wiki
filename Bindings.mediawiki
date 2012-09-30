@@ -81,3 +81,7 @@ Extension documentation is also available in the manual: http://php.net/haru
 ==Perl==
 
 Perl bindings are available in CPAN: http://search.cpan.org/~butilw/PDF-Haru-1.00/lib/PDF/Haru.pm
+
+==JavaScript==
+
+hpdf.js is port of libharu to JavaScript: [https://github.com/manuels/hpdf.js]
