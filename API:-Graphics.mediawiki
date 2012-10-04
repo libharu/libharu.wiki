@@ -87,7 +87,28 @@ Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Clip()==
 
-Not sure what this does. If anyone has used this, please provide a description.
+<pre>
+HPDF_STATUS HPDF_Page_Clip (HPDF_Page page);
+</pre>
+
+'''Description'''
+
+HPDF_Page_Clip() modifies the current clipping path by intersecting it with the current path using the nonzero winding number rule. The clipping path is only modified after the succeeding painting operator. To avoid painting the current path, use the function HPDF_Page_EndPath().
+
+Following painting operations will only affect the regions of the page contained by the clipping path. Initially, the clipping path includes the entire page. There is no way to enlarge the current clipping path, or to replace the clipping path with a new one. The functions HPDF_Page_GSave() and HPDF_Page_GRestore() may be used to save and restore the current graphics state, including the clipping path.
+
+'''Parameters'''
+
+''page'' - The handle of a page object.
+
+'''Graphics Mode'''
+
+Before and after - HPDF_GMODE_PATH_OBJECT.
+
+'''Return Value'''
+
+Returns HPDF_OK on success. 
+Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ClosePath()==
 <pre>
@@ -436,7 +457,28 @@ Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Eoclip()==
 
-Please edit this section if you have used and understand this function.
+<pre>
+HPDF_STATUS HPDF_Page_EoClip (HPDF_Page page);
+</pre>
+
+'''Description'''
+
+HPDF_Page_Clip() modifies the current clipping path by intersecting it with the current path using the even-odd rule. The clipping path is only modified after the succeeding painting operator. To avoid painting the current path, use the function HPDF_Page_EndPath().
+
+Following painting operations will only affect the regions of the page contained by the clipping path. Initially, the clipping path includes the entire page. There is no way to enlarge the current clipping path, or to replace the clipping path with a new one. The functions HPDF_Page_GSave() and HPDF_Page_GRestore() may be used to save and restore the current graphics state, including the clipping path.
+
+'''Parameters'''
+
+''page'' - The handle of a page object.
+
+'''Graphics Mode'''
+
+Before and after - HPDF_GMODE_PATH_OBJECT.
+
+'''Return Value'''
+
+Returns HPDF_OK on success. 
+Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Eofill()==
 <pre>
