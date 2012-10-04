@@ -610,6 +610,7 @@ HPDF_Page_GSave() saves the page's current graphics parameter to the stack. An a
 The parameters that are saved by HPDF_Page_GSave() are:
 
 * Character Spacing
+* Clipping Path
 * Dash Mode
 * Filling Color
 * Flatness
