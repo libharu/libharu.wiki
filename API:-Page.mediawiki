@@ -1,12 +1,12 @@
 ==HPDF_Page_SetWidth()==
 <pre>
-HPDF_STATUS HPDF_Page_SetWidth (HPDF_Page  page, 
+HPDF_STATUS HPDF_Page_SetWidth (HPDF_Page  page,
                                 HPDF_REAL  value);
 </pre>
 
 '''Description'''
 
-HPDF_Page_SetWidth() changes the width of a page. 
+HPDF_Page_SetWidth() changes the width of a page.
 
 '''Parameters'''
 
@@ -26,13 +26,13 @@ HPDF_Page_SetWidth() returns a handle of document object. If it failed, it retur
 
 ==HPDF_Page_SetHeight()==
 <pre>
-HPDF_STATUS HPDF_Page_SetHeight (HPDF_Page  page, 
+HPDF_STATUS HPDF_Page_SetHeight (HPDF_Page  page,
                                  HPDF_REAL  value);
 </pre>
 
 '''Description'''
 
-HPDF_Page_SetHeight() changes the height of a page. 
+HPDF_Page_SetHeight() changes the height of a page.
 
 '''Parameters'''
 
@@ -88,7 +88,7 @@ HPDF_Page_SetSize() changes the size and direction of a page to a predefined siz
 <pre>
  Value                   Description
  -----------------------------------------------------------
- HPDF_PAGE_PORTRAIT      Set the longer value to vertical. 
+ HPDF_PAGE_PORTRAIT      Set the longer value to vertical.
  HPDF_PAGE_LANDSCAPE     Set the longer value to horizontal.
  -----------------------------------------------------------
 </pre>
@@ -111,7 +111,7 @@ When HPDF_Page_SetHeight() succeeds, it returns HPDF_OK. Otherwise, it returns e
 
 '''Description'''
 
-HPDF_Page_SetRotate() sets rotation angle of the page. 
+HPDF_Page_SetRotate() sets rotation angle of the page.
 
 '''Parameters'''
 
@@ -135,7 +135,7 @@ HPDF_REAL HPDF_Page_GetWidth (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_GetWidth() gets the width of the page. 
+HPDF_Page_GetWidth() gets the width of the page.
 
 '''Parameters'''
 
@@ -152,7 +152,7 @@ HPDF_REAL HPDF_Page_GetHeight (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_GetHeight() gets the height of a page. 
+HPDF_Page_GetHeight() gets the height of a page.
 
 '''Parameters'''
 
@@ -169,7 +169,7 @@ HPDF_Destination HPDF_Page_CreateDestination (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_CreateDestination() creates a new destination object for the page. 
+HPDF_Page_CreateDestination() creates a new destination object for the page.
 
 '''Parameters'''
 
@@ -194,7 +194,7 @@ HPDF_Annotation HPDF_Page_CreateTextAnnot  (HPDF_Page       page,
 
 '''Description'''
 
-HPDF_Page_CreateTextAnnot() creates a new text annotation object for the page. 
+HPDF_Page_CreateTextAnnot() creates a new text annotation object for the page.
 
 '''Parameters'''
 
@@ -225,7 +225,7 @@ HPDF_Annotation HPDF_Page_CreateLinkAnnot  (HPDF_Page          page,
 
 '''Description'''
 
-HPDF_Page_CreateLinkAnnot() creates a new link annotation object for the page. 
+HPDF_Page_CreateLinkAnnot() creates a new link annotation object for the page.
 
 '''Parameters'''
 
@@ -254,7 +254,7 @@ HPDF_Annotation HPDF_Page_CreateURILinkAnnot  (HPDF_Page     page,
 
 '''Description'''
 
-HPDF_Page_CreateURILinkAnnot() creates a new web link annotation object for the page. 
+HPDF_Page_CreateURILinkAnnot() creates a new web link annotation object for the page.
 
 '''Parameters'''
 
@@ -280,13 +280,13 @@ HPDF_REAL HPDF_Page_TextWidth (HPDF_Page page, const char *text);
 
 '''Description'''
 
-HPDF_Page_TextWidth() gets the width of the text in current fontsize, character spacing and word spacing. 
+HPDF_Page_TextWidth() gets the width of the text in current fontsize, character spacing and word spacing.
 
 '''Parameters'''
 
-''page'' - The handle of a page object. 
+''page'' - The handle of a page object.
 
-''text'' - The text to get width. 
+''text'' - The text to get width.
 
 '''Returns'''
 
@@ -773,7 +773,7 @@ HPDF_ColorSpace HPDF_Page_GetStrokingColorSpace (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_GetStrokingColorSpace() returns the current value of the page's stroking color space. 
+HPDF_Page_GetStrokingColorSpace() returns the current value of the page's stroking color space.
 
 '''Parameters'''
 
@@ -790,7 +790,7 @@ HPDF_ColorSpace HPDF_Page_GetFillingColorSpace (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_GetFillingColorSpace() returns the current value of the page's stroking color space. 
+HPDF_Page_GetFillingColorSpace() returns the current value of the page's stroking color space.
 
 '''Parameters'''
 
@@ -824,7 +824,7 @@ HPDF_UINT HPDF_Page_GetGStateDepth (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_GetGStateDepth() returns the number of the page's graphics state stack. 
+HPDF_Page_GetGStateDepth() returns the number of the page's graphics state stack.
 
 '''Parameters'''
 

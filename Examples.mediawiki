@@ -15,10 +15,10 @@ line_demo.c is a program which shows various line graphics.
 * [http://libharu.org/demo/LineDemo.cs show source code(c#)]
 * [http://libharu.org/demo/line_demo.pdf show pdf]
 
-http://libharu.org/figures/line_demo.png   
- 
+http://libharu.org/figures/line_demo.png
+
 ===text_demo.c===
-text_demo.c is a program which show various way of text showing. 
+text_demo.c is a program which show various way of text showing.
 * [http://libharu.org/demo/text_demo.c show source code]
 * [http://libharu.org/demo/TextDemo.cs show source code(c#)]
 * [http://libharu.org/demo/text_demo.pdf show pdf]
@@ -26,13 +26,13 @@ text_demo.c is a program which show various way of text showing.
 http://libharu.org/figures/text_demo.png
 
 ===text_demo2.c===
-text_demo2.c is an additional demo program which show various way of text showing. 
+text_demo2.c is an additional demo program which show various way of text showing.
 * [http://libharu.org/demo/text_demo2.c show source code]
 * [http://libharu.org/demo/text_demo2.rb show source code(ruby)]
 * [http://libharu.org/demo/text_demo2.pdf show pdf]
 
 http://libharu.org/figures/text_demo2.png
-  
+
 ===png_demo.c, jpeg_demo.c, raw_image_demo.c===
 These demo programs explain how to load a picture.
 
@@ -125,7 +125,7 @@ For example, type as follows to create list for Korean of KSCms-UHC-HW-H encodin
 * [http://libharu.org/demo/character_map.c show source code]
 
 http://libharu.org/figures/character_map.png
-     
+
 ===grid_sheet.c===
 grid_sheet is a program which uses to design a report. A positioning works becomes easy by overlaying a page with this grid sheet (See text_demo2.c).
 * [http://libharu.org/demo/grid_sheet.c show source code]

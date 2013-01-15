@@ -33,7 +33,7 @@ HPDF_STATUS HPDF_Destination_SetFit (HPDF_Destination dst);
 
 '''Description'''
 
-HPDF_Destination_Fit() sets the appearance of the page to displaying entire page within the window. 
+HPDF_Destination_Fit() sets the appearance of the page to displaying entire page within the window.
 
 '''Parameters'''
 
@@ -60,7 +60,7 @@ HPDF_Destination_SetFitH() defines the appearance of a page to magnifying to fit
 '''Parameters'''
 
 ''dst'' - The handle of a destination object.<br>
-''top'' - The top coordinates of the pege. 
+''top'' - The top coordinates of the pege.
 
 '''Returns'''
 
@@ -84,7 +84,7 @@ HPDF_Destination_SetFitV() defines the appearance of a page to magnifying to fit
 '''Parameters'''
 
 ''dst'' - The handle of a destination object.<br>
-''left'' - The left coordinates of the pege. 
+''left'' - The left coordinates of the pege.
 
 '''Returns'''
 
@@ -112,7 +112,7 @@ HPDF_Destination_SetFitR() defines the appearance of a page to magnifying the pa
 
 ''dst'' - The handle of a destination object.<br>
 ''left'' - The left coordinates of the page.<br>
-''bottom'' - The bottom coordinates of the page.<br> 
+''bottom'' - The bottom coordinates of the page.<br>
 ''right'' - The right coordinates of the page.<br>
 ''top'' - The top coordinates of the page.
 
@@ -132,7 +132,7 @@ HPDF_STATUS HPDF_Destination_SetFitB (HPDF_Destination dst);
 
 '''Description'''
 
-HPDF_Destination_FitB() sets the appearance of the page to magnifying to fit  the bounding box of the page within the window. 
+HPDF_Destination_FitB() sets the appearance of the page to magnifying to fit  the bounding box of the page within the window.
 
 '''Parameters'''
 
@@ -145,7 +145,7 @@ When HPDF_Destination_SetFitB() succeeds, it returns HPDF_OK. Otherwise, it retu
 '''Error codes'''
 
 * HPDF_INVALID_DESTINATION - An invalid destination handle was set.
-  
+
 ==HPDF_Destination_SetFitBH()==
 <pre>
 HPDF_STATUS HPDF_Destination_SetFitBH  (HPDF_Destination  dst,
@@ -159,7 +159,7 @@ HPDF_Destination_SetFitBH() defines the appearance of a page to magnifying to fi
 '''Parameters'''
 
 ''dst'' - The handle of a destination object.<br>
-''top'' - The top coordinates of the pege. 
+''top'' - The top coordinates of the pege.
 
 '''Returns'''
 
@@ -183,7 +183,7 @@ HPDF_Destination_SetFitBV() defines the appearance of a page to magnifying to fi
 '''Parameters'''
 
 ''dst'' - The handle of a destination object.<br>
-''left'' - The left coordinates of the pege. 
+''left'' - The left coordinates of the pege.
 
 '''Returns'''
 

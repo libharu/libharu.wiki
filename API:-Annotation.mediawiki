@@ -29,7 +29,7 @@ HPDF_LinkAnnot_SetHighlightMode() defines the appearance when a mouse clicks on 
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 '''Error codes'''
@@ -47,7 +47,7 @@ HPDF_STATUS HPDF_LinkAnnot_SetBorderStyle  (HPDF_Annotation  annot,
 
 '''Description'''
 
-HPDF_LinkAnnot_SetBorderStyle() defines the style of the annotation's border. 
+HPDF_LinkAnnot_SetBorderStyle() defines the style of the annotation's border.
 
 '''Parameters'''
 
@@ -57,7 +57,7 @@ HPDF_LinkAnnot_SetBorderStyle() defines the style of the annotation's border.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. Otherwise, returns error code and error-handler is invoked. 
+Returns HPDF_OK on success. Otherwise, returns error code and error-handler is invoked.
 
 '''Error codes'''
 
@@ -73,12 +73,12 @@ HPDF_STATUS HPDF_TextAnnot_SetIcon  (HPDF_Annotation   annot,
 
 '''Description'''
 
-HPDF_TextAnnot_SetIcon() defines the style of the annotation's icon. (see example program) 
+HPDF_TextAnnot_SetIcon() defines the style of the annotation's icon. (see example program)
 
 '''Parameters'''
 
 ''annot'' - The handle of an annotation object.<br>
-''icon'' - The style of icon. The following values are available. 
+''icon'' - The style of icon. The following values are available.
 * HPDF_ANNOT_ICON_COMMENT
 * HPDF_ANNOT_ICON_KEY
 * HPDF_ANNOT_ICON_NOTE
@@ -89,7 +89,7 @@ HPDF_TextAnnot_SetIcon() defines the style of the annotation's icon. (see exampl
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 '''Error codes'''
@@ -111,11 +111,11 @@ HPDF_TextAnnot_SetOpened() defines whether the text-annotation is initially open
 '''Parameters'''
 
 ''annot'' - The handle of an annotation object.<br>
-''open'' - HPDF_TRUE means the annotation initially displayed open. 
+''open'' - HPDF_TRUE means the annotation initially displayed open.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 '''Error codes'''
@@ -164,5 +164,5 @@ HPDF_Annotation_SetBorderStyle() defines the appearance of a text annotation.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.

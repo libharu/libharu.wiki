@@ -25,7 +25,7 @@ HPDF_Encoder_GetType() returns one of the following values.
 |This encoder is an encoder for multi byte characters.
 |-
 |HPDF_ENCODER_TYPE_UNINITIALIZED
-|This encoder is uninitialized. (May be it is an encoder for multi byte characters.) 
+|This encoder is uninitialized. (May be it is an encoder for multi byte characters.)
 |-
 |HPDF_ENCODER_UNKNOWN
 |Invalid encoder.
@@ -40,7 +40,7 @@ HPDF_ByteType HPDF_Encoder_GetByteType  (HPDF_Encoder    encoder,
 
 '''Description'''
 
-HPDF_Encoder_GetByteType() returns the type of byte in the text at position index. 
+HPDF_Encoder_GetByteType() returns the type of byte in the text at position index.
 
 '''Parameters'''
 
@@ -74,7 +74,7 @@ HPDF_UNICODE HPDF_Encoder_GetUnicode  (HPDF_Encoder   encoder,
 
 '''Description'''
 
-HPDF_Encoder_GetUnicode() converts a specified character code to unicode. 
+HPDF_Encoder_GetUnicode() converts a specified character code to unicode.
 
 '''Parameters'''
 
@@ -92,7 +92,7 @@ HPDF_WritingMode HPDF_Encoder_GetWritingMode (HPDF_Encoder encoder);
 
 '''Description'''
 
-HPDF_Encoder_GetWritingMode() returns the writing mode for the encoding object. 
+HPDF_Encoder_GetWritingMode() returns the writing mode for the encoding object.
 
 '''Parameters'''
 

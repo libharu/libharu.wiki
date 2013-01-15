@@ -1,20 +1,20 @@
 =Coordinate system=
 
-In the default coordinate system of PDF, shown below, the lower-left corner is at coordinates (0, 0), and the upper-right corner is at coordinates (width, height). 
+In the default coordinate system of PDF, shown below, the lower-left corner is at coordinates (0, 0), and the upper-right corner is at coordinates (width, height).
 The default resolution is 72dpi.
 
 http://libharu.org/figures/figure3.png
 
 <br>
-An application can change the coordinate system by invoking HPDF_Page_Concat (). 
-For example, if an application invokes HPDF_Page_Concat (page, 0.5, 0, 0, 0.5, 100, 100) in the default state, 
+An application can change the coordinate system by invoking HPDF_Page_Concat ().
+For example, if an application invokes HPDF_Page_Concat (page, 0.5, 0, 0, 0.5, 100, 100) in the default state,
 the coordinate system shown above is transformed to the new system shown in the figure below.
 
 http://libharu.org/figures/figure4.png
 
 =Graphics mode=
-In libHaru, each page object maintains a flag named "graphics mode". 
-The graphics mode corresponds to the graphics-object of the PDF specification. 
+In libHaru, each page object maintains a flag named "graphics mode".
+The graphics mode corresponds to the graphics-object of the PDF specification.
 
 The graphics mode is changed by invoking particular functions.
 The functions that can be invoked are decided by the value of the graphics mode.
@@ -31,7 +31,7 @@ Vector graphics are drawn by the following steps:
 
 # Set graphics states (such as line-width, dash-pattern, color...) using "Graphics State Operators" or "Color Operators".
 # Start new path using HPDF_Page_MoveTo(), HPDF_Page_Rectangle(), HPDF_Page_Arc(), or HPDF_Page_Circle().
-# Append to path using "Path Construction Operators". 
+# Append to path using "Path Construction Operators".
 # Stroke or paint the path using "Path Painting Operators".
 
 ==List of Graphics State Operators==
@@ -80,7 +80,7 @@ Text is drawn by the following steps:
 # Set text states (such as font, filling-color...) using "Text State Operators" or "Color Operators". At least HPDF_Page_SetFontAndSize() must be invoked once before invoking "Text Showing Operators".
 # Set text positioning by invoking "Text Positioning Operators".
 # Show text by invoking "Text Showing Operators".
-# Repeat steps 2 to 4 if necessary. 
+# Repeat steps 2 to 4 if necessary.
 # Finish drawing text by invoking HPDF_Page_EndText().
 
 The figure below explains text positioning (needs more explanation).

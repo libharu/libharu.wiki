@@ -19,7 +19,7 @@ There are several types of fonts available in libHaru.
 |Font format for multi-byte characters. Developed by Adobe.
 |}
 
-The application needs to invoke HPDF_GetFont() to get font handle. 
+The application needs to invoke HPDF_GetFont() to get font handle.
 
 Except for base14-fonts, one of the following functions must be used to load the font before invoking HPDF_GetFont():
 
@@ -33,11 +33,11 @@ Except for base14-fonts, one of the following functions must be used to load the
 
 =Base14 Fonts=
 
-Base14 fonts are built into PDF and all viewer applications can display these fonts. 
-An application can get a base14 font handle any time by invoking HPDF_GetFont(). 
+Base14 fonts are built into PDF and all viewer applications can display these fonts.
+An application can get a base14 font handle any time by invoking HPDF_GetFont().
 PDF files which use base14 fonts are smaller than those which use other type of fonts.
 Moreover, PDF processing is faster because there is no need to load external fonts.
-However, base14 fonts are only able to display the latin1 character set. 
+However, base14 fonts are only able to display the latin1 character set.
 To use other character sets, an application must use other fonts.
 
 '''Built-in base14 fonts'''
@@ -72,13 +72,13 @@ If a PFA/PFB file is specified at invoking HPDF_LoadType1FontFromFile(), the gly
 =TrueType Fonts=
 
 libHaru can use TrueType fonts. There are two types of TrueType fonts.
-The '''first format''', with ".ttf" extension, contains only one font-data in the file. 
+The '''first format''', with ".ttf" extension, contains only one font-data in the file.
 HPDF_LoadTTFontFromFile() loads this type of font.
-The '''second format''', with ".ttc" extension, contains multiple font-data in the file. 
-HPDF_LoadTTFontFromFile2() loads this type of font. 
+The '''second format''', with ".ttc" extension, contains multiple font-data in the file.
+HPDF_LoadTTFontFromFile2() loads this type of font.
 HPDF_LoadTTFontFromFile2() has a parameter which is used to specify the index of the font to load.
-If the parameter "embedding" is set to HPDF_TRUE when invoking HPDF_LoadTTFontFromFile() or HPDF_LoadTTFontFromFile2(), the subset of a font is embedded into a PDF file. 
-If not, only the marix data is stored into a PDF file. 
+If the parameter "embedding" is set to HPDF_TRUE when invoking HPDF_LoadTTFontFromFile() or HPDF_LoadTTFontFromFile2(), the subset of a font is embedded into a PDF file.
+If not, only the marix data is stored into a PDF file.
 In this case a viewer application may use an alternative font if it cannot find font.
 
 <pre>

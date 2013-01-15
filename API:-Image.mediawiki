@@ -81,7 +81,7 @@ HPDF_Image_GetColorSpace() gets the name of the image's color space.
 
 '''Returns'''
 
-When HPDF_Image_GetColorSpace() succeed, it returns the following values. Otherwise, it returns NULL. 
+When HPDF_Image_GetColorSpace() succeed, it returns the following values. Otherwise, it returns NULL.
 * "DeviceGray"
 * "DeviceRGB"
 * "DeviceCMYK"
@@ -102,7 +102,7 @@ HPDF_STATUS HPDF_Image_SetColorMask (HPDF_Image   image,
 
 HPDF_Image_SetColorMask() sets the transparent color of the image by the RGB range values.
 The color within the range is displayed as a transparent color.
-The Image must be RGB color space. 
+The Image must be RGB color space.
 
 '''Parameters'''
 
@@ -121,7 +121,7 @@ When HPDF_Image_SetColorMask() succeed, it returns HPDF_OK. Otherwise it returns
 '''Error codes'''
 
 * HPDF_INVALID_IMAGE - An invalid image handle was set.
-* HPDF_INVALID_COLOR_SPACE - An image other than RGB color was specified. 
+* HPDF_INVALID_COLOR_SPACE - An image other than RGB color was specified.
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 * HPDF_INVALID_PARAMETER - An invalid value is specified.
 
@@ -133,12 +133,12 @@ HPDF_STATUS HPDF_Image_SetMaskImage  (HPDF_Image   image,
 
 '''Description'''
 
-HPDF_Image_SetMaskImage() sets the mask image. 
+HPDF_Image_SetMaskImage() sets the mask image.
 
 '''Parameters'''
 
 ''image'' - Specify the handle of an image object.<br>
-''mask_image'' - Specify the handle of an image object which is used as image-mask. This image must be 1bit gray-scale color image. 
+''mask_image'' - Specify the handle of an image object which is used as image-mask. This image must be 1bit gray-scale color image.
 
 '''Returns'''
 
@@ -147,5 +147,5 @@ When HPDF_Image_SetMaskImage() succeed, it returns HPDF_OK. Otherwise it returns
 '''Error codes'''
 
 * HPDF_INVALID_IMAGE - An invalid image handle was set.
-* HPDF_INVALID_BIT_PER_COMPONENT - An invalid bit-per-component. 
+* HPDF_INVALID_BIT_PER_COMPONENT - An invalid bit-per-component.
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.

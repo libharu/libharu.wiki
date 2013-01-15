@@ -11,12 +11,12 @@ HPDF_Doc HPDF_NewEx  (HPDF_Error_Handler   user_error_fn,
                       HPDF_Alloc_Func      user_alloc_fn,
                       HPDF_Free_Func       user_free_fn,
                       HPDF_UINT            mem_pool_buf_size,
-                      void                *user_data); 
+                      void                *user_data);
 </pre>
 
 '''Description'''
 
-HPDF_New() and HPDF_NewEx() create an instance of a document object and initialize it. 
+HPDF_New() and HPDF_NewEx() create an instance of a document object and initialize it.
 
 '''Parameters'''
 
@@ -28,7 +28,7 @@ HPDF_New() and HPDF_NewEx() create an instance of a document object and initiali
 * Memory manager gives memory of requested size to an application, and pools remaining memory to use at next request.
 * If the size of requested memory is larger than the remaining memory, a new memory block is allocated.
 * Unused memory is not released immediately. It is released all together when HPDF_Free() is invoked.
-''user_data'' - User-defined void pointer. This pointer is used by error handling.  
+''user_data'' - User-defined void pointer. This pointer is used by error handling.
 
 '''Return Value'''
 
@@ -62,7 +62,7 @@ HPDF_STATUS HPDF_NewDoc (HPDF_Doc pdf);
 
 '''Description'''
 
-HPDF_NewDoc() creates a new document. 
+HPDF_NewDoc() creates a new document.
 If HPDF_Doc object already has a document, the current document is revoked.
 
 '''Parameters'''
@@ -71,7 +71,7 @@ If HPDF_Doc object already has a document, the current document is revoked.
 
 '''Return Value'''
 
-HPDF_NewDoc () returns HPDF_OK on success. 
+HPDF_NewDoc () returns HPDF_OK on success.
 Otherwise, it returns error-code and error-handler is called.
 
 '''Error codes'''
@@ -91,9 +91,9 @@ void HPDF_FreeDocAll (HPDF_Doc pdf);
 
 '''Description'''
 
-HPDF_FreeDoc() and HPDF_FreeDocAll() revoke the current document. 
+HPDF_FreeDoc() and HPDF_FreeDocAll() revoke the current document.
 
-HPDF_FreeDoc() keeps and recycles loaded resources (such as fonts and encodings) when new document requires these resources. 
+HPDF_FreeDoc() keeps and recycles loaded resources (such as fonts and encodings) when new document requires these resources.
 
 HPDF_FreeDocAll() revokes the current document and all resources.
 
@@ -107,7 +107,7 @@ HDPF_NewDoc()
 
 ==HPDF_SaveToFile()==
 <pre>
-HPDF_STATUS HPDF_SaveToFile (HPDF_Doc      pdf, 
+HPDF_STATUS HPDF_SaveToFile (HPDF_Doc      pdf,
                              const char   *file_name);
 </pre>
 
@@ -175,8 +175,8 @@ When  HPDF_GetStreamSize() succeeds, it returns the size of the temporary stream
 
 ==HPDF_ReadFromStream()==
 <pre>
-HPDF_STATUS HPDF_ReadFromStream (HPDF_Doc      pdf, 
-                                 HPDF_BYTE    *buf, 
+HPDF_STATUS HPDF_ReadFromStream (HPDF_Doc      pdf,
+                                 HPDF_BYTE    *buf,
                                  HPDF_UINT32  *size);
 </pre>
 
@@ -188,7 +188,7 @@ HPDF_ReadFromStream() copies the data from the temporary stream of the document 
 
 ''pdf'' - The handle of a document object.<br>
 ''buf'' - Pointer to the buffer.<br>
-''size'' - The size of buffer. 
+''size'' - The size of buffer.
 
 After HPDF_ReadFromStream() is executed, the number of bytes read is set into "size".
 
@@ -249,7 +249,7 @@ If the specified document handle is valid, it returns HPDF_TRUE. Otherwise, it r
 
 ==HPDF_SetErrorHandler()==
 <pre>
-HPDF_STATUS HPDF_SetErrorHandler (HPDF_Doc            pdf, 
+HPDF_STATUS HPDF_SetErrorHandler (HPDF_Doc            pdf,
                                   HPDF_Error_Handler  user_error_fn);
 </pre>
 
@@ -338,7 +338,7 @@ When  HPDF_SetPageConfiguration() succeeds, it returns HPDF_OK. Otherwise, it re
 
 ==HPDF_SetPageLayout()==
 <pre>
-HPDF_STATUS HPDF_SetPageLayout (HPDF_Doc         pdf, 
+HPDF_STATUS HPDF_SetPageLayout (HPDF_Doc         pdf,
                                 HPDF_PageLayout  layout);
 </pre>
 
@@ -384,7 +384,7 @@ When  HPDF_GetPageLayout() succeeds, it returns the current setting for page lay
 
 ==HPDF_SetPageMode()==
 <pre>
-HPDF_STATUS HPDF_SetPageMode (HPDF_Doc       pdf, 
+HPDF_STATUS HPDF_SetPageMode (HPDF_Doc       pdf,
                               HPDF_PageMode  mode);
 </pre>
 
@@ -431,7 +431,7 @@ When HPDF_GetPageMode() succeeds, it returns the current setting for page mode.
 
 ==HPDF_SetOpenAction()==
 <pre>
-HPDF_STATUS HPDF_SetOpenAction (HPDF_Doc         pdf, 
+HPDF_STATUS HPDF_SetOpenAction (HPDF_Doc         pdf,
                                 HPDF_Destination open_action);
 </pre>
 
@@ -486,7 +486,7 @@ HPDF_AddPage() creates a new page and adds it after the last page of a document.
 
 '''Return Value'''
 
-HPDF_AddPage() returns the handle of created page object on success. 
+HPDF_AddPage() returns the handle of created page object on success.
 Otherwise, it returns error-code and error-handler is called.
 
 '''Error codes'''
@@ -510,7 +510,7 @@ HPDF_InsertPage() creates a new page and inserts it just before the specified pa
 
 '''Return Value'''
 
-HPDF_InsertPage() returns the handle of created page object on success. 
+HPDF_InsertPage() returns the handle of created page object on success.
 Otherwise, it returns NULL and error-handler is called.
 
 '''Error codes'''
@@ -534,7 +534,7 @@ HPDF_STATUS HPDF_AddPageLabel (HPDF_Doc            pdf,
 
 HPDF_AddPageLabel() adds a page labeling range for the document.
 
-The page label is shown in the thumbnails view. 
+The page label is shown in the thumbnails view.
 
 '''Parameters'''
 
@@ -568,7 +568,7 @@ HPDF_AddPageLabel(pdf, 4, HPDF_PAGE_NUM_STYLE_DECIMAL, 1, "");
 HPDF_AddPageLabel(pdf, 7, HPDF_PAGE_NUM_STYLE_DECIMAL, 8, "A-");
 </pre>
 
-Result in a document with pages labeled : 
+Result in a document with pages labeled :
 
 <pre>
 i, ii, iii, iv, 1, 2, 3, A-8, A-9, ...
@@ -576,8 +576,8 @@ i, ii, iii, iv, 1, 2, 3, A-8, A-9, ...
 
 ==HPDF_GetFont()==
 <pre>
-HPDF_Font HPDF_GetFont (HPDF_Doc     pdf, 
-                        const char  *font_name, 
+HPDF_Font HPDF_GetFont (HPDF_Doc     pdf,
+                        const char  *font_name,
                         const char  *encoding_name);
 </pre>
 
@@ -605,8 +605,8 @@ When HPDF_GetFont() succeeds, it returns the handle of a font object. Otherwise,
 
 ==HPDF_LoadType1FontFromFile()==
 <pre>
-const char* HPDF_LoadType1FontFromFile (HPDF_Doc     pdf, 
-                                        const char  *afmfilename, 
+const char* HPDF_LoadType1FontFromFile (HPDF_Doc     pdf,
+                                        const char  *afmfilename,
                                         const char  *pfmfilename);
 </pre>
 
@@ -634,8 +634,8 @@ When HPDF_LoadType1FontFromFile() succeeds, it returns the name of a font. Other
 
 ==HPDF_LoadTTFontFromFile()==
 <pre>
-const char* HPDF_LoadTTFontFromFile (HPDF_Doc     pdf, 
-                                     const char  *file_name, 
+const char* HPDF_LoadTTFontFromFile (HPDF_Doc     pdf,
+                                     const char  *file_name,
                                      HPDF_BOOL    embedding);
 </pre>
 
@@ -667,9 +667,9 @@ When HPDF_LoadTTFontFromFile() succeeds, it returns the name of a font. Otherwis
 
 ==HPDF_LoadTTFontFromFile2()==
 <pre>
-HPDF_STATUS HPDF_LoadTTFontFromFile2 (HPDF_Doc     pdf, 
-                                      const char  *file_name, 
-                                      HPDF_UINT    index, 
+HPDF_STATUS HPDF_LoadTTFontFromFile2 (HPDF_Doc     pdf,
+                                      const char  *file_name,
+                                      HPDF_UINT    index,
                                       HPDF_BOOL    embedding);
 </pre>
 
@@ -837,7 +837,7 @@ When HPDF_UseCNSFonts() succeeds, it returns HPDF_OK. Otherwise, it returns erro
 
 ==HPDF_GetEncoder()==
 <pre>
-HPDF_Encoder HPDF_GetEncoder (HPDF_Doc     pdf, 
+HPDF_Encoder HPDF_GetEncoder (HPDF_Doc     pdf,
                               const char  *encoding_name);
 </pre>
 
@@ -881,7 +881,7 @@ It returns a handle of an encoder object or NULL.
 
 ==HPDF_SetCurrentEncoder()==
 <pre>
-HPDF_STATUS HPDF_SetCurrentEncoder (HPDF_Doc     pdf, 
+HPDF_STATUS HPDF_SetCurrentEncoder (HPDF_Doc     pdf,
                                      const char  *encoding_name);
 </pre>
 
@@ -1014,13 +1014,13 @@ When HPDF_UseCNTEncodings() succeeds, it returns HPDF_OK. Otherwise, it returns 
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 * HPDF_DUPLICATE_REGISTRATION - The encoding of the same name has already been registered.
 
-=Other Functions= 
+=Other Functions=
 
 ==HPDF_CreateOutline()==
 <pre>
-HPDF_Outline HPDF_CreateOutline (HPDF_Doc pdf, 
-                                 HPDF_Outline parent, 
-                                 const char *title, 
+HPDF_Outline HPDF_CreateOutline (HPDF_Doc pdf,
+                                 HPDF_Outline parent,
+                                 const char *title,
                                  HPDF_Encoder encoder);
 </pre>
 
@@ -1048,7 +1048,7 @@ When HPDF_CreateOutline() succeeds, it returns the handle of created outline obj
 
 ==HPDF_LoadPngImageFromFile()==
 <pre>
-HPDF_Image HPDF_LoadPngImageFromFile (HPDF_Doc    pdf, 
+HPDF_Image HPDF_LoadPngImageFromFile (HPDF_Doc    pdf,
                                       const char *filename);
 </pre>
 
@@ -1074,7 +1074,7 @@ When  HPDF_LoadPngImageFromFile() succeeds, it returns the handle of an image ob
 
 ==HPDF_LoadPngImageFromFile2()==
 <pre>
-HPDF_Image HPDF_LoadPngImageFromFile2 (HPDF_Doc     pdf, 
+HPDF_Image HPDF_LoadPngImageFromFile2 (HPDF_Doc     pdf,
                                        const char  *filename);
 </pre>
 
@@ -1125,7 +1125,7 @@ This function loads the data without any conversion. So it is usually faster tha
 
 * '''HPDF_CS_DEVICE_GRAY - 8 bit gray scale image'''
 
-The gray scale describes each pixel with one byte. 
+The gray scale describes each pixel with one byte.
 For each byte, 0X00 is maximum dark, 0XFF maximum light.
 The size of the image data is (width * height) bytes.
 
@@ -1138,7 +1138,7 @@ The sequence of bytes for an 8-pixel 8-bit image with 2 rows and 4 columns would
 
 * '''HPDF_CS_DEVICE_RGB - 24 bit RGB color image'''
 
-The 24 bit RGB color image describes each pixel with three bytes (Red, Green, Blue). 
+The 24 bit RGB color image describes each pixel with three bytes (Red, Green, Blue).
 For each byte, 0X00 is maximum dark, 0XFF maximum light.
 The size of the image data is (width * height * 3) bytes.
 
@@ -1151,7 +1151,7 @@ The sequence of bytes for an 8-pixel 24-bit image with 2 rows and 4 columns woul
 
 * '''HPDF_CS_DEVICE_CMYK - 32 bit CMYK color image.'''
 
-The 32 bit CMYK color image describes each pixel with four bytes (Cyan, Magenta, Yellow, Black). 
+The 32 bit CMYK color image describes each pixel with four bytes (Cyan, Magenta, Yellow, Black).
 The size of the image data is (width * height * 4) bytes.
 For each byte, 0X00 is maximum dark, 0XFF maximum light.
 
@@ -1268,7 +1268,7 @@ When  HPDF_LoadJpegImageFromMem() succeeds, it returns the handle of an image ob
 
 ==HPDF_LoadJpegImageFromFile()==
 <pre>
-HPDF_Image HPDF_LoadJpegImageFromFile (HPDF_Doc     pdf, 
+HPDF_Image HPDF_LoadJpegImageFromFile (HPDF_Doc     pdf,
                                        const char  *filename);
 </pre>
 
@@ -1293,8 +1293,8 @@ When  HPDF_LoadJpegImageFromFile() succeeds, it returns the handle of an image o
 
 ==HPDF_SetInfoAttr()==
 <pre>
-HPDF_STATUS HPDF_SetInfoAttr (HPDF_Doc       pdf, 
-                              HPDF_InfoType  type, 
+HPDF_STATUS HPDF_SetInfoAttr (HPDF_Doc       pdf,
+                              HPDF_InfoType  type,
                               const char    *value);
 </pre>
 
@@ -1330,7 +1330,7 @@ HPDF_GetInfoAttr(), HPDF_SetInfoDateAttr()
 
 ==HPDF_GetInfoAttr()==
 <pre>
-const char* HPDF_GetInfoAttr (HPDF_Doc       pdf, 
+const char* HPDF_GetInfoAttr (HPDF_Doc       pdf,
                               HPDF_InfoType  type);
 </pre>
 
@@ -1379,8 +1379,8 @@ typedef  struct  _HPDF_Date {
     HPDF_INT    off_minutes;
 } HPDF_Date;
 
-HPDF_STATUS HPDF_Info_SetInfoDateAttr (HPDF_Doc       pdf, 
-                                       HPDF_InfoType  type, 
+HPDF_STATUS HPDF_Info_SetInfoDateAttr (HPDF_Doc       pdf,
+                                       HPDF_InfoType  type,
                                        HPDF_Date      value);
 </pre>
 
@@ -1448,8 +1448,8 @@ HPDF_GetInfoAttr(), HPDF_SetInfoAttr()
 
 ==HPDF_SetPassword()==
 <pre>
-HPDF_STATUS HPDF_SetPassword (HPDF_Doc     pdf, 
-                              const char  *owner_passwd, 
+HPDF_STATUS HPDF_SetPassword (HPDF_Doc     pdf,
+                              const char  *owner_passwd,
                               const char  *user_passwd);
 </pre>
 
@@ -1461,10 +1461,10 @@ If the password is set, document contents are encrypted.
 '''Parameters'''
 
 ''pdf'' - The handle of a document object.<br>
-''owner_password'' - The password for the owner of the document. 
+''owner_password'' - The password for the owner of the document.
 The owner can change the permission of the document.
 NULL, zero length string, and the same value as user password are not allowed.<br>
-''user_password'' - The password for the user of the document. 
+''user_password'' - The password for the user of the document.
 The user_password may be set to NULL or zero length string.
 
 '''Return Value'''
@@ -1479,7 +1479,7 @@ When  HPDF_SetPassword() succeeds, it returns HPDF_OK. Otherwise, it returns err
 
 ==HPDF_SetPermission()==
 <pre>
-HPDF_STATUS HPDF_SetPermission (HPDF_Doc   pdf, 
+HPDF_STATUS HPDF_SetPermission (HPDF_Doc   pdf,
                                 HPDF_UINT  permission);
 </pre>
 
@@ -1509,8 +1509,8 @@ When  HPDF_SetPermission() succeeds, it returns HPDF_OK. Otherwise, it returns e
 
 ==HPDF_SetEncryptionMode()==
 <pre>
-HPDF_STATUS HPDF_SetEncryptionMode (HPDF_Doc          pdf, 
-                                    HPDF_EncryptMode  mode, 
+HPDF_STATUS HPDF_SetEncryptionMode (HPDF_Doc          pdf,
+                                    HPDF_EncryptMode  mode,
                                     HPDF_UINT         key_len);
 </pre>
 
@@ -1542,7 +1542,7 @@ When HPDF_SetEncryptionMode() succeeds, it returns HPDF_OK. Otherwise, it return
 
 ==HPDF_SetCompressionMode()==
 <pre>
-HPDF_STATUS HPDF_SetCompressionMode (HPDF_Doc    pdf, 
+HPDF_STATUS HPDF_SetCompressionMode (HPDF_Doc    pdf,
                                      HPDF_UINT   mode);
 </pre>
 

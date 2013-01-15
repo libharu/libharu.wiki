@@ -27,7 +27,7 @@ After - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_BeginText()==
@@ -50,7 +50,7 @@ After - HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 '''See Also'''
@@ -82,7 +82,7 @@ After - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Clip()==
@@ -107,7 +107,7 @@ Before and after - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ClosePath()==
@@ -118,7 +118,7 @@ HPDF_STATUS HPDF_Page_ClosePath (HPDF_Page page);
 '''Description'''
 
 HPDF_Page_ClosePath() appends a straight line from the current point to the start point of sub path.
-The current point is moved to the start point of sub path. 
+The current point is moved to the start point of sub path.
 
 '''Parameters'''
 
@@ -130,7 +130,7 @@ Before and after - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ClosePathStroke()==
@@ -154,7 +154,7 @@ After - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ClosePathEofillStroke()==
@@ -164,7 +164,7 @@ HPDF_STATUS HPDF_Page_ClosePathEoillStroke (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_ClosePathEofillStroke() closes the current path, fills the current path using the even-odd rule, then paints the path. 
+HPDF_Page_ClosePathEofillStroke() closes the current path, fills the current path using the even-odd rule, then paints the path.
 
 '''Parameters'''
 
@@ -177,7 +177,7 @@ After - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ClosePathFillStroke()==
@@ -187,7 +187,7 @@ HPDF_STATUS HPDF_Page_ClosePathFillStroke (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_ClosePathFillStroke() closes the current path, fills the current path using the nonzero winding number rule, then paints the path. 
+HPDF_Page_ClosePathFillStroke() closes the current path, fills the current path using the nonzero winding number rule, then paints the path.
 
 '''Parameters'''
 
@@ -200,7 +200,7 @@ After - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Concat()==
@@ -221,26 +221,26 @@ HPDF_Page_Concat() concatenates the page's current transformation matrix and spe
 For example, if you want to rotate the coordinate system of the page by 45 degrees, use HPDF_Page_Concat() as follows.
 
   float rad1 = 45 / 180 * 3.141592;
-  HPDF_Page_Concat (page, cos (rad1), sin (rad1), -sin (rad1), cos (rad1), 220, 350); 
+  HPDF_Page_Concat (page, cos (rad1), sin (rad1), -sin (rad1), cos (rad1), 220, 350);
 
 To change the coordinate system of the page to 300 dpi, use HPDF_Page_Concat() as follows.
 
-  HPDF_Page_Concat (page, 72.0f / 300.0f, 0, 0, 72.0f / 300.0f, 0, 0); 
+  HPDF_Page_Concat (page, 72.0f / 300.0f, 0, 0, 72.0f / 300.0f, 0, 0);
 
 Invoke HPDF_Page_GSave() before HPDF_Page_Concat(). Then the change by HPDF_Page_Concat() can be restored by invoking HPDF_Page_GRestore().
 
   /* save the current graphics states */
   HPDF_Page_GSave (page);
-  
+
   /* concatenate the transformation matrix */
   HPDF_Page_Concat (page, 72.0f / 300.0f, 0, 0, 72.0f / 300.0f, 0, 0);
-  
+
   /* show text on the translated coordinates */
   HPDF_Page_BeginText (page);
   HPDF_Page_MoveTextPos (page, 50, 100);
   HPDF_Page_ShowText (page, "Text on the translated coordinates");
   HPDF_Page_EndText (page);
-  
+
   /* restore the graphics states */
   HPDF_Page_GRestore (page);
 
@@ -253,7 +253,7 @@ An application can invoke HPDF_Page_GSave() when the graphics mode of the page i
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_CurveTo()==
@@ -284,7 +284,7 @@ Before and after - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_CurveTo2()==
@@ -313,7 +313,7 @@ Before and after - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_CurveTo3()==
@@ -343,7 +343,7 @@ Before and after - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_DrawImage()==
@@ -366,7 +366,7 @@ HPDF_Page_DrawImage() shows an image in one operation.
 ''image'' - The handle of an image object.<br>
 ''x'', ''y'' - The lower-left point of the region where image is displayed.<br>
 ''width'' - The width of the region where image is displayed.<br>
-''height'' - The width of the region where image is displayed. 
+''height'' - The width of the region where image is displayed.
 
 '''Graphics Mode'''
 
@@ -374,7 +374,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Ellipse()==
@@ -402,7 +402,7 @@ Before and after - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_EndPath()==
@@ -425,7 +425,7 @@ After - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_EndText()==
@@ -448,7 +448,7 @@ After: HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 '''See Also'''
@@ -477,7 +477,7 @@ Before and after - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Eofill()==
@@ -500,7 +500,7 @@ After - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_EofillStroke()==
@@ -510,7 +510,7 @@ HPDF_STATUS HPDF_Page_EofillStroke (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_EofillStroke() fills the current path using the even-odd rule, then paints the path. 
+HPDF_Page_EofillStroke() fills the current path using the even-odd rule, then paints the path.
 
 '''Parameters'''
 
@@ -523,7 +523,7 @@ After - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ExecuteXObject()==
@@ -550,7 +550,7 @@ After - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_FillStroke()==
@@ -560,7 +560,7 @@ HPDF_STATUS HPDF_Page_FillStroke (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_FillStroke() fills the current path using the nonzero winding number rule, then paints the path. 
+HPDF_Page_FillStroke() fills the current path using the nonzero winding number rule, then paints the path.
 
 '''Parameters'''
 
@@ -573,7 +573,7 @@ After - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_GRestore()==
@@ -595,7 +595,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_GSave()==
@@ -638,7 +638,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_LineTo()==
@@ -663,7 +663,7 @@ Before and after - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_MoveTextPos()==
@@ -675,34 +675,7 @@ HPDF_STATUS HPDF_Page_MoveTextPos (HPDF_Page  page,
 
 '''Description'''
 
-HPDF_Page_MoveTextPos() changes the current text position, using the specified offset values. If the current text position is (x1, y1), the new text position will be (x1 + x, y1 + y). 
-
-'''Parameters'''
-
-''page'' - The handle of a page object.<br>
-''x'', ''y'' - The offset to new text position. 
-
-'''Graphics Mode'''
-
-Before and after - HPDF_GMODE_TEXT_OBJECT.
-
-'''Return Value'''
-
-Returns HPDF_OK on success. 
-Otherwise, returns error code and error-handler is invoked.
-
-==HPDF_Page_MoveTextPos2()==
-<pre>
-HPDF_STATUS HPDF_Page_MoveTextPos2  (HPDF_Page  page,
-                                     HPDF_REAL  x,
-                                     HPDF_REAL  y);
-</pre>
-
-'''Description'''
-
-HPDF_Page_MoveTextPos2() changes the current text position, using the specified offset values. If the current text position is (x1, y1), the new text position will be (x1 + x, y1 + y). 
-
-Also, the text-leading is set to -y.  
+HPDF_Page_MoveTextPos() changes the current text position, using the specified offset values. If the current text position is (x1, y1), the new text position will be (x1 + x, y1 + y).
 
 '''Parameters'''
 
@@ -715,7 +688,34 @@ Before and after - HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
+Otherwise, returns error code and error-handler is invoked.
+
+==HPDF_Page_MoveTextPos2()==
+<pre>
+HPDF_STATUS HPDF_Page_MoveTextPos2  (HPDF_Page  page,
+                                     HPDF_REAL  x,
+                                     HPDF_REAL  y);
+</pre>
+
+'''Description'''
+
+HPDF_Page_MoveTextPos2() changes the current text position, using the specified offset values. If the current text position is (x1, y1), the new text position will be (x1 + x, y1 + y).
+
+Also, the text-leading is set to -y.
+
+'''Parameters'''
+
+''page'' - The handle of a page object.<br>
+''x'', ''y'' - The offset to new text position.
+
+'''Graphics Mode'''
+
+Before and after - HPDF_GMODE_TEXT_OBJECT.
+
+'''Return Value'''
+
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_MoveTo()==
@@ -741,7 +741,7 @@ After - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_MoveToNextLine()==
@@ -789,12 +789,12 @@ After - HPDF_GMODE_PATH_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetCharSpace()==
 <pre>
-HPDF_STATUS HPDF_Page_SetCharSpace (HPDF_Page page, 
+HPDF_STATUS HPDF_Page_SetCharSpace (HPDF_Page page,
                                     HPDF_REAL value);
 </pre>
 
@@ -813,7 +813,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetCMYKFill()==
@@ -840,7 +840,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetCMYKStroke()==
@@ -867,7 +867,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetDash()==
@@ -901,7 +901,7 @@ http://libharu.org/figures/figure19.png
 ''page'' - The handle of a page object.<br>
 ''dash_pattern'' - Pattern of dashes and gaps used to stroke paths.<br>
 ''num_elem'' - Number of elements in dash_pattern. 0 <= num_param <= 8.<br>
-''phase'' - The phase in which the pattern begins (default is 0). 
+''phase'' - The phase in which the pattern begins (default is 0).
 
 '''Graphics Mode'''
 
@@ -909,12 +909,12 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetExtGState()==
 <pre>
-HPDF_STATUS HPDF_Page_SetExtGState (HPDF_Page page, 
+HPDF_STATUS HPDF_Page_SetExtGState (HPDF_Page page,
                                     HPDF_ExtGState ext_gstate);
 </pre>
 
@@ -933,7 +933,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetFontAndSize()==
@@ -958,7 +958,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetGrayFill()==
@@ -981,7 +981,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetGrayStroke()==
@@ -1004,7 +1004,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetHorizontalScalling()==
@@ -1027,12 +1027,12 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetLineCap()==
 <pre>
-HPDF_STATUS HPDF_Page_SetLineCap (HPDF_Page     page, 
+HPDF_STATUS HPDF_Page_SetLineCap (HPDF_Page     page,
                                   HPDF_LineCap  line_cap);
 </pre>
 
@@ -1059,7 +1059,7 @@ HPDF_Page_SetLineCap() sets the shape to be used at the ends of lines.
 |-
 |HPDF_PROJECTING_SCUARE_END
 |http://libharu.org/figures/figure12.png
-|Line continues beyond endpoint, goes on half the endpoint stroke width. 
+|Line continues beyond endpoint, goes on half the endpoint stroke width.
 |}
 
 '''Graphics Mode'''
@@ -1068,12 +1068,12 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetLineJoin()==
 <pre>
-HPDF_STATUS HPDF_Page_SetLineJoin (HPDF_Page      page, 
+HPDF_STATUS HPDF_Page_SetLineJoin (HPDF_Page      page,
                                    HPDF_LineJoin  line_join);
 </pre>
 
@@ -1106,12 +1106,12 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetLineWidth()==
 <pre>
-HPDF_STATUS HPDF_Page_SetLineWidth (HPDF_Page page, 
+HPDF_STATUS HPDF_Page_SetLineWidth (HPDF_Page page,
                                     HPDF_REAL line_width);
 </pre>
 
@@ -1130,12 +1130,12 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetMiterLimit()==
 <pre>
-HPDF_STATUS HPDF_Page_SetMiterLimit (HPDF_Page  page, 
+HPDF_STATUS HPDF_Page_SetMiterLimit (HPDF_Page  page,
                                      HPDF_REAL  miter_limit);
 </pre>
 
@@ -1146,7 +1146,7 @@ XXX
 '''Parameters'''
 
 ''page'' - The handle of a page object.<br>
-''miter_limit'' - 
+''miter_limit'' -
 
 '''Graphics Mode'''
 
@@ -1154,7 +1154,7 @@ XXX
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetRGBFill()==
@@ -1172,7 +1172,7 @@ HPDF_Page_SetRGBFill() sets the filling color.
 '''Parameters'''
 
 ''page'' - The handle of a page object.<br>
-''r'', ''g'', ''b'' - The level of each color element. They must be between 0 and 1. (See "Colors") 
+''r'', ''g'', ''b'' - The level of each color element. They must be between 0 and 1. (See "Colors")
 
 '''Graphics Mode'''
 
@@ -1180,7 +1180,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetRGBStroke()==
@@ -1198,7 +1198,7 @@ HPDF_Page_SetRGBStroke() sets the stroking color.
 '''Parameters'''
 
 ''page'' - The handle of a page object.<br>
-''r'', ''g'', ''b'' - The level of each color element. They must be between 0 and 1. (See "Colors") 
+''r'', ''g'', ''b'' - The level of each color element. They must be between 0 and 1. (See "Colors")
 
 '''Graphics Mode'''
 
@@ -1206,12 +1206,12 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetTextLeading()==
 <pre>
-HPDF_STATUS HPDF_Page_SetTextLeading (HPDF_Page page, 
+HPDF_STATUS HPDF_Page_SetTextLeading (HPDF_Page page,
                                       HPDF_REAL value);
 </pre>
 
@@ -1230,7 +1230,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetTextMatrix()==
@@ -1264,22 +1264,22 @@ The initial value of text rendering mode is HPDF_FILL.
 |HPDF_FILL
 |http://libharu.org/figures/figure23.png
 |-
-|HPDF_STROKE	
+|HPDF_STROKE
 |http://libharu.org/figures/figure24.png
 |-
-|HPDF_FILL_THEN_STROKE	
+|HPDF_FILL_THEN_STROKE
 |http://libharu.org/figures/figure25.png
 |-
-|HPDF_INVISIBLE	
+|HPDF_INVISIBLE
 |
 |-
-|HPDF_FILL_CLIPPING	
+|HPDF_FILL_CLIPPING
 |http://libharu.org/figures/figure26.png
 |-
-|HPDF_STROKE_CLIPPING	
+|HPDF_STROKE_CLIPPING
 |http://libharu.org/figures/figure27.png
 |-
-|HPDF_FILL_STROKE_CLIPPING	
+|HPDF_FILL_STROKE_CLIPPING
 |http://libharu.org/figures/figure28.png
 |-
 |HPDF_CLIPPING
@@ -1292,18 +1292,18 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetTextRise()==
 <pre>
-HPDF_STATUS HPDF_Page_SetTextRise (HPDF_Page page, 
+HPDF_STATUS HPDF_Page_SetTextRise (HPDF_Page page,
                                    HPDF_REAL value);
 </pre>
 
 '''Description'''
 
-HPDF_Page_SetTextRise() moves the text position in vertical direction by  
+HPDF_Page_SetTextRise() moves the text position in vertical direction by
 the amount of ''value''. Useful for making subscripts or superscripts.
 
 '''Parameters'''
@@ -1317,12 +1317,12 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetWordSpace()==
 <pre>
-HPDF_STATUS HPDF_Page_SetWordSpace (HPDF_Page page, 
+HPDF_STATUS HPDF_Page_SetWordSpace (HPDF_Page page,
                                     HPDF_REAL value);
 </pre>
 
@@ -1341,7 +1341,7 @@ Before and after - HPDF_GMODE_PAGE_DESCRIPTION or HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ShowText()==
@@ -1364,7 +1364,7 @@ Before and after - HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 '''See Also'''
@@ -1374,7 +1374,7 @@ Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ShowTextNextLine()==
 <pre>
-HPDF_STATUS HPDF_Page_ShowTextNextLine (HPDF_Page page, 
+HPDF_STATUS HPDF_Page_ShowTextNextLine (HPDF_Page page,
                                         const char *text);
 </pre>
 
@@ -1393,7 +1393,7 @@ Before and after - HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 '''See Also'''
@@ -1424,7 +1424,7 @@ Before and after - HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 '''See Also'''
@@ -1452,7 +1452,7 @@ After - HPDF_GMODE_PAGE_DESCRIPTION.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_TextOut()==
@@ -1479,7 +1479,7 @@ Before and after - HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 '''See Also'''
@@ -1501,7 +1501,7 @@ HPDF_STATUS HPDF_Page_TextRect (HPDF_Page            page,
 
 '''Description'''
 
-HPDF_Page_TextRext() prints the text inside the specified region. 
+HPDF_Page_TextRext() prints the text inside the specified region.
 
 '''Parameters'''
 
@@ -1535,5 +1535,5 @@ Before and after - HPDF_GMODE_TEXT_OBJECT.
 
 '''Return Value'''
 
-Returns HPDF_OK on success. 
+Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.

@@ -88,11 +88,11 @@ HPDF_INT HPDF_Font_GetAscent (HPDF_Font font);
 
 '''Description'''
 
-HPDF_Font_GetAscent() gets the vertical ascent of the font. 
+HPDF_Font_GetAscent() gets the vertical ascent of the font.
 
 '''Parameters'''
 
-''font'' - The handle of a font object. 
+''font'' - The handle of a font object.
 
 '''Return Value'''
 
@@ -105,11 +105,11 @@ HPDF_INT HPDF_Font_GetDescent (HPDF_Font font);
 
 '''Description'''
 
-HPDF_Font_GetDescent() gets the vertical descent of the font. 
+HPDF_Font_GetDescent() gets the vertical descent of the font.
 
 '''Parameters'''
 
-''font'' - The handle of a font object. 
+''font'' - The handle of a font object.
 
 '''Return Value'''
 
@@ -122,11 +122,11 @@ HPDF_UINT HPDF_Font_GetXHeight (HPDF_Font font);
 
 '''Description'''
 
-HPDF_Font_GetXHeight() gets the distance from the baseline of lowercase letters. 
+HPDF_Font_GetXHeight() gets the distance from the baseline of lowercase letters.
 
 '''Parameters'''
 
-''font'' - The handle of a font object. 
+''font'' - The handle of a font object.
 
 '''Return Value'''
 
@@ -139,11 +139,11 @@ HPDF_UINT HPDF_Font_GetCapHeight (HPDF_Font font);
 
 '''Description'''
 
-HPDF_Font_GetCapHeight() gets the distance from the baseline of uppercase letters. 
+HPDF_Font_GetCapHeight() gets the distance from the baseline of uppercase letters.
 
 '''Parameters'''
 
-''font'' - The handle of a font object. 
+''font'' - The handle of a font object.
 
 '''Return Value'''
 
@@ -165,7 +165,7 @@ HPDF_TextWidth HPDF_Font_TextWidth  (HPDF_Font          font,
 
 '''Description'''
 
-HPDF_Font_TextWidth() gets total width of the text, number of characters, and number of words. 
+HPDF_Font_TextWidth() gets total width of the text, number of characters, and number of words.
 
 '''Parameters'''
 
