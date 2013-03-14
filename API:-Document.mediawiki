@@ -1014,6 +1014,29 @@ When HPDF_UseCNTEncodings() succeeds, it returns HPDF_OK. Otherwise, it returns 
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 * HPDF_DUPLICATE_REGISTRATION - The encoding of the same name has already been registered.
 
+==HPDF_UseUTFEncodings()==
+<pre>
+HPDF_STATUS HPDF_UseUTFEncodings (HPDF_Doc pdf);
+</pre>
+
+'''Description'''
+
+HPDF_UseUTFEncodings() enables UTF-8 encodings. After HPDF_UseUTFEncodings() is invoked, an application can render UTF-8 encoded Unicode text (up to 3-byte UTF-8 sequences only) with TrueType fonts.
+
+'''Parameters'''
+
+''pdf'' - The handle of a document object.
+
+'''Return Value'''
+
+When HPDF_UseUTFEncodings() succeeds, it returns HPDF_OK. Otherwise, it returns error code and error-handler is invoked.
+
+'''Error codes'''
+
+* HPDF_INVALID_DOCUMENT - An invalid document handle was set.
+* HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
+* HPDF_DUPLICATE_REGISTRATION - The encoding of the same name has already been registered.
+
 =Other Functions=
 
 ==HPDF_CreateOutline()==
