@@ -1021,7 +1021,8 @@ HPDF_STATUS HPDF_UseUTFEncodings (HPDF_Doc pdf);
 
 '''Description'''
 
-HPDF_UseUTFEncodings() enables UTF-8 encodings. After HPDF_UseUTFEncodings() is invoked, an application can render UTF-8 encoded Unicode text (up to 3-byte UTF-8 sequences only) with TrueType fonts.
+HPDF_UseUTFEncodings() enables UTF-8 encodings. After HPDF_UseUTFEncodings() is invoked, an application can include UTF-8 encoded Unicode text (up to 3-byte UTF-8 sequences only). An application can use the following Unicode encodings (but only with TrueType fonts):
+* UTF-8
 
 '''Parameters'''
 
