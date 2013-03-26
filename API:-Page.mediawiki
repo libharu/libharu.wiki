@@ -875,3 +875,49 @@ HPDF_Page_SetSlideShow() configures the setting for slide transition of the page
 '''Returns'''
 
 When HPDF_Page_SetSlideShow() succeed, it returns HPDF_OK, otherwise it returns error code and error-handler is invoked.
+
+==HPDF_Page_New_Content_Stream()==
+<pre>
+HPDF_STATUS HPDF_Page_New_Content_Stream  (HPDF_Page  page,
+                                           HPDF_Dict* new_stream);
+</pre>
+
+'''Description'''
+
+Call HPDF_Page_New_Content_Stream whenever you want to change to a new content stream on the page. The call can return a reference to the new content stream in new_stream. This reference can be used on a later page to call HPDF_Page_Insert_Shared_Content_Stream.
+
+The use case is when you need to place a considerable amount of identical content on multiple pages. On the first occurrence of the content, call HPDF_Page_New_Content_Stream before you start creating the content, in order to place the content in a separate stream. Call HPDF_Page_New_Content_Stream again after you have finished the content. Then, on subsequent pages, call HPDF_Page_Insert_Shared_Content_Stream to place the content on that page.
+
+
+'''Parameters'''
+
+''page'' - The handle of a page object.
+
+''new_stream'' - A reference to a HPDF_Dict that identifies the new stream.
+
+'''Returns'''
+
+When HPDF_Page_New_Content_Stream() succeed, it returns HPDF_OK, otherwise it returns an error code.
+
+==HPDF_Page_Insert_Shared_Content_Stream()==
+<pre>
+HPDF_STATUS HPDF_Page_Insert_Shared_Content_Stream  (HPDF_Page  page,
+                                                     HPDF_Dict* shared_stream);
+</pre>
+
+'''Description'''
+
+Call HPDF_Page_New_Content_Stream whenever you want to change to a new content stream on the page. The call can return a reference to the new content stream in new_stream. This reference can be used on a later page to call HPDF_Page_Insert_Shared_Content_Stream.
+
+The use case is when you need to place a considerable amount of identical content on multiple pages. On the first occurrence of the content, call HPDF_Page_New_Content_Stream before you start creating the content, in order to place the content in a separate stream. Call HPDF_Page_New_Content_Stream again after you have finished the content. Then, on subsequent pages, call HPDF_Page_Insert_Shared_Content_Stream to place the content on that page.
+
+
+'''Parameters'''
+
+''page'' - The handle of a page object.
+
+''shared_stream'' - A reference to a HPDF_Dict previously returned from HPDF_Page_New_Content_Stream.
+
+'''Returns'''
+
+When HPDF_Page_Insert_Shared_Content_Stream() succeed, it returns HPDF_OK, otherwise it returns an error code.
