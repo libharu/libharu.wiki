@@ -1403,9 +1403,9 @@ typedef  struct  _HPDF_Date {
     HPDF_INT    off_minutes;
 } HPDF_Date;
 
-HPDF_STATUS HPDF_Info_SetInfoDateAttr (HPDF_Doc       pdf,
-                                       HPDF_InfoType  type,
-                                       HPDF_Date      value);
+HPDF_STATUS HPDF_SetInfoDateAttr (HPDF_Doc       pdf,
+                                  HPDF_InfoType  type,
+                                  HPDF_Date      value);
 </pre>
 
 '''Description'''
