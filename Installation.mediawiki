@@ -5,6 +5,8 @@ Unpack the libharu package.
  tar -xvzf libharu-X.X.X.tar.gz
  cd libharu-X.X.X
 
+If the ./configure script is missing (which is the case for Git checkouts and Github tarballs), run ./buildconf.sh script to generate it. You'll need autoconf and libtool packages installed to do that.
+
 Run the configure script.
  ./configure [--prefix=/usr/local] [--with-zlib] [--with-png] [--with-libdir=lib]
 
