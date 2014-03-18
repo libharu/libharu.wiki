@@ -10,7 +10,7 @@ HPDF_STATUS HPDF_Page_Arc  (HPDF_Page    page,
 
 '''Description'''
 
-HPDF_Page_Arc() appends a circle arc to the current path.
+HPDF_Page_Arc() appends a circle arc to the current path. Angles are given in degrees, with 0 degrees being vertical, upward, from the (x,y) position. 
 
 '''Parameters'''
 
