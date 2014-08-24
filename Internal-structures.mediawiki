@@ -3,7 +3,7 @@
 A handle is an opaque pointer to handle objects. All functions in Haru include one or more handles in their parameter list.
 The following figure illustrates the relationship between the various types of handles.
 
-http://libharu.org/figures/figure2.png
+[[http://libharu.org/figures/figure2.png]]
 
 =Document Handle (HPDF_Doc)=
 The document handle is a handle to operate on a document object.
