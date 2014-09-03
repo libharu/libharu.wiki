@@ -3,14 +3,14 @@
 In the default coordinate system of PDF, shown below, the lower-left corner is at coordinates (0, 0), and the upper-right corner is at coordinates (width, height).
 The default resolution is 72dpi.
 
-http://libharu.org/figures/figure3.png
+[[http://libharu.org/figures/figure3.png]]
 
 <br>
 An application can change the coordinate system by invoking HPDF_Page_Concat ().
 For example, if an application invokes HPDF_Page_Concat (page, 0.5, 0, 0, 0.5, 100, 100) in the default state,
 the coordinate system shown above is transformed to the new system shown in the figure below.
 
-http://libharu.org/figures/figure4.png
+[[http://libharu.org/figures/figure4.png]]
 
 =Graphics mode=
 In libHaru, each page object maintains a flag named "graphics mode".
@@ -21,7 +21,7 @@ The functions that can be invoked are decided by the value of the graphics mode.
 
 The following figure shows the relationships of the graphics mode.
 
-http://libharu.org/figures/figure6.png
+[[http://libharu.org/figures/figure6.png]]
 
 =Path Painting=
 
@@ -85,7 +85,7 @@ Text is drawn by the following steps:
 
 The figure below explains text positioning (needs more explanation).
 
-http://libharu.org/figures/figure5.png
+[[http://libharu.org/figures/figure5.png]]
 
 ==List of Text State Operator==
 # HPDF_Page_SetCharSpace
