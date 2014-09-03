@@ -35,42 +35,42 @@ Vector graphics are drawn by the following steps:
 # Stroke or paint the path using "Path Painting Operators".
 
 ==List of Graphics State Operators==
-# HPDF_Page_Concat
-# HPDF_Page_SetDash
-# HPDF_Page_SetFlat
-# HPDF_Page_SetLineCap
-# HPDF_Page_SetLineJoin
-# HPDF_Page_SetLineWidth
-# HPDF_Page_SetMiterLimit
+# [[API:-Graphics#HPDF_Page_Concat|HPDF_Page_Concat()]]
+# [[API:-Graphics#HPDF_Page_SetDash|HPDF_Page_SetDash()]]
+# [[API:-Graphics#HPDF_Page_SetFlat|HPDF_Page_SetFlat()]]
+# [[API:-Graphics#HPDF_Page_SetLineCap|HPDF_Page_SetLineCap()]]
+# [[API:-Graphics#HPDF_Page_SetLineJoin|HPDF_Page_SetLineJoin()]]
+# [[API:-Graphics#HPDF_Page_SetLineWidth|HPDF_Page_SetLineWidth()]]
+# [[API:-Graphics#HPDF_Page_SetMiterLimit|HPDF_Page_SetMiterLimit()]]
 
 ==List of Color Operators==
-# HPDF_Page_SetCMYKFill
-# HPDF_Page_SetCMYKStroke
-# HPDF_Page_SetGrayFill
-# HPDF_Page_SetGrayStroke
-# HPDF_Page_SetRGBFill
-# HPDF_Page_SetRGBStroke
+# [[API:-Graphics#HPDF_Page_SetCMYKFill|HPDF_Page_SetCMYKFill()]]
+# [[API:-Graphics#HPDF_Page_SetCMYKStroke|HPDF_Page_SetCMYKStroke()]]
+# [[API:-Graphics#HPDF_Page_SetGrayFill|HPDF_Page_SetGrayFill()]]
+# [[API:-Graphics#HPDF_Page_SetGrayStroke|HPDF_Page_SetGrayStroke()]]
+# [[API:-Graphics#HPDF_Page_SetRGBFill|HPDF_Page_SetRGBFill()]]
+# [[API:-Graphics#HPDF_Page_SetRGBStroke|HPDF_Page_SetRGBStroke()]]
 
 ==List of Path Construction Operators==
-# [[Documentation/API/Graphics#HPDF_Page_Arc()|HPDF_Page_Arc()]]
-# [[Documentation/API/Graphics#HPDF_Page_Circle()|HPDF_Page_Circle()]]
-# [[Documentation/API/Graphics#HPDF_Page_CurveTo()|HPDF_Page_CurveTo()]]
-# [[Documentation/API/Graphics#HPDF_Page_CurveTo2()|HPDF_Page_CurveTo2()]]
-# [[Documentation/API/Graphics#HPDF_Page_CurveTo3()|HPDF_Page_CurveTo3()]]
-# [[Documentation/API/Graphics#HPDF_Page_LineTo()|HPDF_Page_LineTo()]]
-# [[Documentation/API/Graphics#HPDF_Page_MoveTo()|HPDF_Page_MoveTo()]]
-# [[Documentation/API/Graphics#HPDF_Page_Rectangle()|HPDF_Page_Rectangle()]]
+# [[API:-Graphics#HPDF_Page_Arc|HPDF_Page_Arc()]]
+# [[API:-Graphics#HPDF_Page_Circle|HPDF_Page_Circle()]]
+# [[API:-Graphics#HPDF_Page_CurveTo|HPDF_Page_CurveTo()]]
+# [[API:-Graphics#HPDF_Page_CurveTo2|HPDF_Page_CurveTo2()]]
+# [[API:-Graphics#HPDF_Page_CurveTo3|HPDF_Page_CurveTo3()]]
+# [[API:-Graphics#HPDF_Page_LineTo|HPDF_Page_LineTo()]]
+# [[API:-Graphics#HPDF_Page_MoveTo|HPDF_Page_MoveTo()]]
+# [[API:-Graphics#HPDF_Page_Rectangle|HPDF_Page_Rectangle()]]
 
 ==List of Path Painting Operators==
-# HPDF_Page_ClosePathFillStroke
-# HPDF_Page_ClosePathEofillStroke
-# HPDF_Page_ClosePathStroke
-# HPDF_Page_Eofill
-# HPDF_Page_EofillStroke
-# HPDF_Page_EndPath
-# HPDF_Page_Fill
-# HPDF_Page_FillStroke
-# HPDF_Page_Stroke
+# [[API:-Graphics#HPDF_Page_ClosePathFillStroke|HPDF_Page_ClosePathFillStroke()]]
+# [[API:-Graphics#HPDF_Page_ClosePathEofillStroke|HPDF_Page_ClosePathEofillStroke()]]
+# [[API:-Graphics#HPDF_Page_ClosePathStroke|HPDF_Page_ClosePathStroke()]]
+# [[API:-Graphics#HPDF_Page_Eofill|HPDF_Page_Eofill()]]
+# [[API:-Graphics#HPDF_Page_EofillStroke|HPDF_Page_EofillStroke()]]
+# [[API:-Graphics#HPDF_Page_EndPath|HPDF_Page_EndPath()]]
+# [[API:-Graphics#HPDF_Page_Fill|HPDF_Page_Fill()]]
+# [[API:-Graphics#HPDF_Page_FillStroke|HPDF_Page_FillStroke()]]
+# [[API:-Graphics#HPDF_Page_Stroke|HPDF_Page_Stroke()]]
 
 =Text Showing=
 
@@ -88,25 +88,25 @@ The figure below explains text positioning (needs more explanation).
 [[http://libharu.org/figures/figure5.png]]
 
 ==List of Text State Operator==
-# HPDF_Page_SetCharSpace
-# HPDF_Page_SetFontAndSize
-# HPDF_Page_SetHorizontalScalling
-# HPDF_Page_SetTextLeading
-# HPDF_Page_SetTextRenderingMode
-# HPDF_Page_SetTextRise
-# HPDF_Page_SetWordSpace
+# [[API:-Graphics#HPDF_Page_SetCharSpace|HPDF_Page_SetCharSpace()]]
+# [[API:-Graphics#HPDF_Page_SetFontAndSize|HPDF_Page_SetFontAndSize()]]
+# [[API:-Graphics#HPDF_Page_SetHorizontalScalling|HPDF_Page_SetHorizontalScalling()]]
+# [[API:-Graphics#HPDF_Page_SetTextLeading|HPDF_Page_SetTextLeading()]]
+# [[API:-Graphics#HPDF_Page_SetTextRenderingMode|HPDF_Page_SetTextRenderingMode()]]
+# [[API:-Graphics#HPDF_Page_SetTextRise|HPDF_Page_SetTextRise()]]
+# [[API:-Graphics#HPDF_Page_SetWordSpace|HPDF_Page_SetWordSpace()]]
 
 ==List of Text Positioning Operators==
-# HPDF_Page_MoveTextPos
-# HPDF_Page_MoveTextPos2
-# HPDF_Page_SetTextMatrix
+# [[API:-Graphics#HPDF_Page_MoveTextPos|HPDF_Page_MoveTextPos()]]
+# [[API:-Graphics#HPDF_Page_MoveTextPos2|HPDF_Page_MoveTextPos2()]]
+# [[API:-Graphics#HPDF_Page_SetTextMatrix|HPDF_Page_SetTextMatrix()]]
 
 ==List of Text Showing Operators==
-# HPDF_Page_ShowText
-# HPDF_Page_ShowTextNextLine
-# HPDF_Page_ShowTextNextLineEx
-# HPDF_Page_TextOut
-# HPDF_Page_TextRect
+# [[API:-Graphics#HPDF_Page_ShowText|HPDF_Page_ShowText()]]
+# [[API:-Graphics#HPDF_Page_ShowTextNextLine|HPDF_Page_ShowTextNextLine()]]
+# [[API:-Graphics#HPDF_Page_ShowTextNextLineEx|HPDF_Page_ShowTextNextLineEx()]]
+# [[API:-Graphics#HPDF_Page_TextOut|HPDF_Page_TextOut()]]
+# [[API:-Graphics#HPDF_Page_TextRect|HPDF_Page_TextRect()]]
 
 =Colors=
 Colors are specified using three real numbers (ie ones with a decimal point) in the form R G B where each number defines the amount of red (R), green (G) and blue (B) in a color. The valid numbers are from 0.0 to 1.0 inclusive.
