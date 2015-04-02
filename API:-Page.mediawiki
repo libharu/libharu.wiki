@@ -95,7 +95,7 @@ HPDF_Page_SetSize() changes the size and direction of a page to a predefined siz
 
 '''Returns'''
 
-When HPDF_Page_SetHeight() succeeds, it returns HPDF_OK. Otherwise, it returns error-code and error-handler is called.
+When HPDF_Page_SetSize() succeeds, it returns HPDF_OK. Otherwise, it returns error-code and error-handler is called.
 
 '''Error codes'''
 
