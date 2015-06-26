@@ -1,7 +1,7 @@
 ==HPDF_Font_GetFontName()==
-<pre>
+<source lang="c">
 const char * HPDF_Font_GetFontName (HPDF_Font font);
-</pre>
+</source>
 
 '''Description'''
 
@@ -16,9 +16,9 @@ HPDF_Font_GetFontName() gets the name of the font.
 Returns font name on success. Otherwise, returns NULL.
 
 ==HPDF_Font_GetEncodingName()==
-<pre>
+<source lang="c">
 const char * HPDF_Font_GetEncodingName (HPDF_Font font);
-</pre>
+</source>
 
 '''Description'''
 
@@ -33,9 +33,9 @@ HPDF_Font_GetEncodingName() gets the encoding name of the font.
 Returns font name on success. Otherwise, returns NULL.
 
 ==HPDF_Font_GetUnicodeWidth()==
-<pre>
+<source lang="c">
 HPDF_INT HPDF_Font_GetUnicodeWidth (HPDF_Font font, HPDF_UNICODE code);
-</pre>
+</source>
 
 '''Description'''
 
@@ -55,7 +55,7 @@ Actual width of the character on the page can be calculated as follows:
 Returns character width on success. Otherwise, returns NULL.
 
 ==HPDF_Font_GetBBox()==
-<pre>
+<source lang="c">
 typedef  struct _HPDF_Rect {
     HPDF_REAL  left;
     HPDF_REAL  bottom;
@@ -66,7 +66,7 @@ typedef  struct _HPDF_Rect {
 typedef struct _HPDF_Rect HPDF_Box;
 
 HPDF_Box HPDF_Font_GetBBox (HPDF_Font font);
-</pre>
+</source>
 
 '''Description'''
 
@@ -82,9 +82,9 @@ On success, seturns HPDF_Box struct specifying the font bounding box.<br>
 Otherwise, returns a HPDF_Box struct of {0, 0, 0, 0}.
 
 ==HPDF_Font_GetAscent()==
-<pre>
+<source lang="c">
 HPDF_INT HPDF_Font_GetAscent (HPDF_Font font);
-</pre>
+</source>
 
 '''Description'''
 
@@ -99,9 +99,9 @@ HPDF_Font_GetAscent() gets the vertical ascent of the font.
 Returns font vertical ascent on success. Otherwise, returns 0.
 
 ==HPDF_Font_GetDescent()==
-<pre>
+<source lang="c">
 HPDF_INT HPDF_Font_GetDescent (HPDF_Font font);
-</pre>
+</source>
 
 '''Description'''
 
@@ -116,9 +116,9 @@ HPDF_Font_GetDescent() gets the vertical descent of the font.
 Returns font vertical descent on success. Otherwise, returns 0.
 
 ==HPDF_Font_GetXHeight()==
-<pre>
+<source lang="c">
 HPDF_UINT HPDF_Font_GetXHeight (HPDF_Font font);
-</pre>
+</source>
 
 '''Description'''
 
@@ -133,9 +133,9 @@ HPDF_Font_GetXHeight() gets the distance from the baseline of lowercase letters.
 Returns font x-height value on success. Otherwise, returns 0.
 
 ==HPDF_Font_GetCapHeight()==
-<pre>
+<source lang="c">
 HPDF_UINT HPDF_Font_GetCapHeight (HPDF_Font font);
-</pre>
+</source>
 
 '''Description'''
 
@@ -150,7 +150,7 @@ HPDF_Font_GetCapHeight() gets the distance from the baseline of uppercase letter
 Returns font cap height on success. Otherwise, returns 0.
 
 ==HPDF_Font_TextWidth()==
-<pre>
+<source lang="c">
 typedef struct _HPDF_TextWidth {
     HPDF_UINT numchars;
     HPDF_UINT numwords;
@@ -161,7 +161,7 @@ typedef struct _HPDF_TextWidth {
 HPDF_TextWidth HPDF_Font_TextWidth  (HPDF_Font          font,
                                      const HPDF_BYTE   *text,
                                      HPDF_UINT          len);
-</pre>
+</source>
 
 '''Description'''
 
@@ -179,7 +179,7 @@ On success, returns HPDF_TextWidth struct including calculation result.<br>
 Otherwise, returns HPDF_TextWidth struct whose attributes are all 0.
 
 ==HPDF_Font_MeasureText()==
-<pre>
+<source lang="c">
 HPDF_UINT HPDF_Font_MeasureText (HPDF_Font          font,
                                  const HPDF_BYTE   *text,
                                  HPDF_UINT          len,
@@ -189,7 +189,7 @@ HPDF_UINT HPDF_Font_MeasureText (HPDF_Font          font,
                                  HPDF_REAL          word_space,
                                  HPDF_BOOL          wordwrap,
                                  HPDF_REAL         *real_width);
-</pre>
+</source>
 
 '''Description'''
 
