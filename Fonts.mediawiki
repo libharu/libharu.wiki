@@ -62,7 +62,7 @@ Type1 is a format of outline fonts developed by Adobe. An AFM file is necessary 
 When an application uses an external Type1 font, an application has to invoke HPDF_LoadType1FontFromFile() before invoking HPDF_GetFont().
 The return value of HPDF_LoadType1FontFromFile() is used as font-name parameter of HPDF_GetFont().
 If a PFA/PFB file is specified at invoking HPDF_LoadType1FontFromFile(), the glyf data of the font is embedded to the PDF file. Otherwise, only metrics data in AFM file is embedded.
-<pre>
+<source lang="c">
  font_name = HPDF_LoadType1FontFromFile (pdf, "a010013l.afm", "a010013l.pfb");
  hfont = HPDF_GetFont (pdf, font_name, "CP1250");
 
@@ -81,7 +81,7 @@ If the parameter "embedding" is set to HPDF_TRUE when invoking HPDF_LoadTTFontFr
 If not, only the marix data is stored into a PDF file.
 In this case a viewer application may use an alternative font if it cannot find font.
 
-<pre>
+<source lang="c">
  font_name = HPDF_LoadTTFontFromFile (pdf, "/usr/local/fonts/arial.ttf", HPDF_TRUE);
  hfont = HPDF_GetFont (pdf, font_name, "CP1250");
 
@@ -113,7 +113,7 @@ An application have to invoke the following functions once before using CID font
 |It makes Korean fonts (Batang, Dotum, BatangChe, DotumChe) to become available.
 |}
 
-<pre>
+<source lang="c">
  HPDF_UseJPFonts (pdf);
  HPDF_UseJPEncodings (pdf);
 
