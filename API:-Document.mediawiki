@@ -1,10 +1,10 @@
 =Basic Functions=
 
 ==HPDF_New()==
-<pre lang="c">
+<source lang="c" collapse="true" first-line="2" highlight="[4,6]" title="title">
 HPDF_Doc HPDF_New  (HPDF_Error_Handler    user_error_fn,
                     void                 *user_data);
-</pre>
+</source>
 
 <pre lang="c">
 HPDF_Doc HPDF_NewEx  (HPDF_Error_Handler   user_error_fn,
