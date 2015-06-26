@@ -1,7 +1,7 @@
 ==HPDF_Image_GetSize()==
-<pre>
+<source lang="c">
 HPDF_Point HPDF_Image_GetSize (HPDF_Image image);
-</pre>
+</source>
 
 '''Description'''
 
@@ -16,9 +16,9 @@ HPDF_Image_GetSize() gets the size of the image of an image object.
 When HPDF_Image_GetSize() succeed, it returns a HPDF_Point struct which includes the size of the image. Otherwise, it returns a HPDF_Point struct whose value is (0, 0).
 
 ==HPDF_Image_GetWidth()==
-<pre>
+<source lang="c">
 HPDF_UINT HPDF_Image_GetWidth (HPDF_Image image);
-</pre>
+</source>
 
 '''Description'''
 
@@ -33,9 +33,9 @@ HPDF_Image_GetWidth() gets the width of the image of an image object.
 When HPDF_Image_GetWidth() succeed, it returns the width of the image. Otherwise, it returns 0.
 
 ==HPDF_Image_GetHeight()==
-<pre>
+<source lang="c">
 HPDF_UINT HPDF_Image_GetHeight (HPDF_Image  image);
-</pre>
+</source>
 
 '''Description'''
 
@@ -50,9 +50,9 @@ HPDF_Image_GetHeight() gets the height of the image of an image object.
 When HPDF_Image_GetHeight() succeed, it returns the height of the image. Otherwise, it returns 0.
 
 ==HPDF_Image_GetBitsPerComponent()==
-<pre>
+<source lang="c">
 HPDF_UINT HPDF_Image_GetBitsPerComponent (HPDF_Image image);
-</pre>
+</source>
 
 '''Description'''
 
@@ -67,9 +67,9 @@ HPDF_Image_GetBitsPerComponent() gets the number of bits used to describe each c
 When HPDF_Image_GetHeight() succeed, it returns the number of bits. Otherwise, it returns 0.
 
 ==HPDF_Image_GetColorSpace()==
-<pre>
+<source lang="c">
 const char* HPDF_Image_GetColorSpace(HPDF_Image  image);
-</pre>
+</source>
 
 '''Description'''
 
@@ -88,7 +88,7 @@ When HPDF_Image_GetColorSpace() succeed, it returns the following values. Otherw
 * "Indexed"
 
 ==HPDF_Image_SetColorMask()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Image_SetColorMask (HPDF_Image   image,
                                      HPDF_UINT    rmin,
                                      HPDF_UINT    rmax,
@@ -96,7 +96,7 @@ HPDF_STATUS HPDF_Image_SetColorMask (HPDF_Image   image,
                                      HPDF_UINT    gmax,
                                      HPDF_UINT    bmin,
                                      HPDF_UINT    bmax);
-</pre>
+</source>
 
 '''Description'''
 
@@ -126,10 +126,10 @@ When HPDF_Image_SetColorMask() succeed, it returns HPDF_OK. Otherwise it returns
 * HPDF_INVALID_PARAMETER - An invalid value is specified.
 
 ==HPDF_Image_SetMaskImage()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Image_SetMaskImage  (HPDF_Image   image,
                                       HPDF_Image   mask_image);
-</pre>
+</source>
 
 '''Description'''
 
