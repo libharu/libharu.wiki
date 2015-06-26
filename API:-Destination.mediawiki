@@ -1,10 +1,10 @@
 ==HPDF_Destination_SetXYZ()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Destination_SetXYZ (HPDF_Destination  dst,
                                      HPDF_REAL         left,
                                      HPDF_REAL         top,
                                      HPDF_REAL         zoom);
-</pre>
+</source>
 
 '''Description'''
 
@@ -27,9 +27,9 @@ When HPDF_Destination_SetXYZ() succeeds, it returns HPDF_OK. Otherwise, it retur
 * HPDF_INVALID_PARAMETER - An invalid value was set at either left, top or zoom parameter.
 
 ==HPDF_Destination_SetFit()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Destination_SetFit (HPDF_Destination dst);
-</pre>
+</source>
 
 '''Description'''
 
@@ -48,10 +48,10 @@ When HPDF_Destination_SetFit() succeeds, it returns HPDF_OK. Otherwise, it retur
 * HPDF_INVALID_DESTINATION - An invalid destination handle was set.
 
 ==HPDF_Destination_SetFitH()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Destination_SetFitH (HPDF_Destination  dst,
                                       HPDF_REAL         top);
-</pre>
+</source>
 
 '''Description'''
 
@@ -72,10 +72,10 @@ When HPDF_Destination_SetFitH() succeeds, it returns HPDF_OK. Otherwise, it retu
 * HPDF_INVALID_PARAMETER - An invalid value was set at either left, top or zoom parameter.
 
 ==HPDF_Destination_SetFitV()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Destination_SetFitV  (HPDF_Destination  dst,
                                        HPDF_REAL         left);
-</pre>
+</source>
 
 '''Description'''
 
@@ -96,13 +96,13 @@ When HPDF_Destination_SetFitV() succeeds, it returns HPDF_OK. Otherwise, it retu
 * HPDF_INVALID_PARAMETER - An invalid value was set at either left, top or zoom parameter.
 
 ==HPDF_Destination_SetFitR()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Destination_SetFitR  (HPDF_Destination  dst,
                                        HPDF_REAL         left,
                                        HPDF_REAL         bottom,
                                        HPDF_REAL         right,
                                        HPDF_REAL         top);
-</pre>
+</source>
 
 '''Description'''
 
@@ -126,9 +126,9 @@ When HPDF_Destination_SetR() succeeds, it returns HPDF_OK. Otherwise, it returns
 * HPDF_INVALID_PARAMETER - An invalid value was set at either left, top or zoom parameter.
 
 ==HPDF_Destination_SetFitB()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Destination_SetFitB (HPDF_Destination dst);
-</pre>
+</source>
 
 '''Description'''
 
@@ -147,10 +147,10 @@ When HPDF_Destination_SetFitB() succeeds, it returns HPDF_OK. Otherwise, it retu
 * HPDF_INVALID_DESTINATION - An invalid destination handle was set.
 
 ==HPDF_Destination_SetFitBH()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Destination_SetFitBH  (HPDF_Destination  dst,
                                         HPDF_REAL         top);
-</pre>
+</source>
 
 '''Description'''
 
@@ -171,10 +171,10 @@ When HPDF_Destination_SetFitBH() succeeds, it returns HPDF_OK. Otherwise, it ret
 * HPDF_INVALID_PARAMETER - An invalid value was set at either left, top or zoom parameter.
 
 ==HPDF_Destination_SetFitBV()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Destination_SetFitBV  (HPDF_Destination  dst,
                                         HPDF_REAL         top);
-</pre>
+</source>
 
 '''Description'''
 
