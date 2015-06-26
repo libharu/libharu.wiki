@@ -1,12 +1,12 @@
 ==HPDF_Page_Arc()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_Arc  (HPDF_Page    page,
                             HPDF_REAL    x,
                             HPDF_REAL    y,
                             HPDF_REAL    radius,
                             HPDF_REAL    ang1,
                             HPDF_REAL    ang2);
-</pre>
+</source>
 
 '''Description'''
 
@@ -31,9 +31,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_BeginText()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_BeginText (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -58,12 +58,12 @@ Otherwise, returns error code and error-handler is invoked.
 [[#HPDF_Page_EndText()|HPDF_Page_EndText()]]
 
 ==HPDF_Page_Circle()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_Circle  (HPDF_Page     page,
                                HPDF_REAL     x,
                                HPDF_REAL     y,
                                HPDF_REAL     radius);
-</pre>
+</source>
 
 '''Description'''
 
@@ -87,9 +87,9 @@ Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Clip()==
 
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_Clip (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -111,9 +111,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ClosePath()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_ClosePath (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -134,9 +134,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ClosePathStroke()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_ClosePathStroke (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -158,9 +158,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ClosePathEofillStroke()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_ClosePathEoillStroke (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -181,9 +181,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ClosePathFillStroke()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_ClosePathFillStroke (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -204,7 +204,7 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Concat()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_Concat  (HPDF_Page    page,
                                HPDF_REAL    a,
                                HPDF_REAL    b,
@@ -212,7 +212,7 @@ HPDF_STATUS HPDF_Page_Concat  (HPDF_Page    page,
                                HPDF_REAL    d,
                                HPDF_REAL    x,
                                HPDF_REAL    y);
-</pre>
+</source>
 
 '''Description'''
 
@@ -257,7 +257,7 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_CurveTo()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_CurveTo  (HPDF_Page    page,
                                 HPDF_REAL    x1,
                                 HPDF_REAL    y1,
@@ -265,7 +265,7 @@ HPDF_STATUS HPDF_Page_CurveTo  (HPDF_Page    page,
                                 HPDF_REAL    y2,
                                 HPDF_REAL    x3,
                                 HPDF_REAL    y3);
-</pre>
+</source>
 
 '''Description'''
 
@@ -288,13 +288,13 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_CurveTo2()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_CurveTo2  (HPDF_Page    page,
                                  HPDF_REAL    x2,
                                  HPDF_REAL    y2,
                                  HPDF_REAL    x3,
                                  HPDF_REAL    y3);
-</pre>
+</source>
 
 '''Description'''
 
@@ -317,13 +317,13 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_CurveTo3()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_CurveTo3  (HPDF_Page    page,
                                  HPDF_REAL    x1,
                                  HPDF_REAL    y1,
                                  HPDF_REAL    x3,
                                  HPDF_REAL    y3);
-</pre>
+</source>
 
 '''Description'''
 
@@ -347,14 +347,14 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_DrawImage()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_DrawImage  (HPDF_Page    page,
                                   HPDF_Image   image,
                                   HPDF_REAL    x,
                                   HPDF_REAL    y,
                                   HPDF_REAL    width,
                                   HPDF_REAL    height);
-</pre>
+</source>
 
 '''Description'''
 
@@ -378,13 +378,13 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Ellipse()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_Ellipse  (HPDF_Page   page,
                                 HPDF_REAL   x,
                                 HPDF_REAL   y,
                                 HPDF_REAL   x_radius,
                                 HPDF_REAL   y_radius);
-</pre>
+</source>
 
 '''Description'''
 
@@ -406,9 +406,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_EndPath()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_EndPath (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -429,9 +429,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_EndText()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_EndText (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -457,9 +457,9 @@ Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Eoclip()==
 
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_EoClip (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -481,9 +481,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Eofill()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_Eofill (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -504,9 +504,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_EofillStroke()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_EofillStroke (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -531,9 +531,9 @@ Otherwise, returns error code and error-handler is invoked.
 Please edit this section if you have used and understand this function.
 
 ==HPDF_Page_Fill()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_Fill (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -554,9 +554,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_FillStroke()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_FillStroke (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -577,9 +577,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_GRestore()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_GRestore (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -599,9 +599,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_GSave()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_GSave (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -642,11 +642,11 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_LineTo()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_LineTo  (HPDF_Page  page,
                                HPDF_REAL  x,
                                HPDF_REAL  y);
-</pre>
+</source>
 
 '''Description'''
 
@@ -667,11 +667,11 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_MoveTextPos()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_MoveTextPos (HPDF_Page  page,
                                    HPDF_REAL  x,
                                    HPDF_REAL  y);
-</pre>
+</source>
 
 '''Description'''
 
@@ -692,11 +692,11 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_MoveTextPos2()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_MoveTextPos2  (HPDF_Page  page,
                                      HPDF_REAL  x,
                                      HPDF_REAL  y);
-</pre>
+</source>
 
 '''Description'''
 
@@ -719,11 +719,11 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_MoveTo()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_MoveTo  (HPDF_Page  page,
                                HPDF_REAL  x,
                                HPDF_REAL  y);
-</pre>
+</source>
 
 '''Description'''
 
@@ -745,9 +745,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_MoveToNextLine()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_MoveToNextLine (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -763,13 +763,13 @@ XXX
 XXX
 
 ==HPDF_Page_Rectangle()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_Rectangle  (HPDF_Page  page,
                                   HPDF_REAL  x,
                                   HPDF_REAL  y,
                                   HPDF_REAL  width,
                                   HPDF_REAL  height);
-</pre>
+</source>
 
 '''Description'''
 
@@ -793,10 +793,10 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetCharSpace()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetCharSpace (HPDF_Page page,
                                     HPDF_REAL value);
-</pre>
+</source>
 
 '''Description'''
 
@@ -817,13 +817,13 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetCMYKFill()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetCMYKFill  (HPDF_Page  page,
                                     HPDF_REAL  c,
                                     HPDF_REAL  m,
                                     HPDF_REAL  y,
                                     HPDF_REAL  k);
-</pre>
+</source>
 
 '''Description'''
 
@@ -844,13 +844,13 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetCMYKStroke()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetCMYKStroke (HPDF_Page  page,
                                      HPDF_REAL  c,
                                      HPDF_REAL  m,
                                      HPDF_REAL  y,
                                      HPDF_REAL  k);
-</pre>
+</source>
 
 '''Description'''
 
@@ -871,12 +871,12 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetDash()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetDash  (HPDF_Page           page,
                                 const HPDF_UINT16  *dash_ptn,
                                 HPDF_UINT           num_elem,
                                 HPDF_UINT           phase);
-</pre>
+</source>
 
 '''Description'''
 
@@ -913,10 +913,10 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetExtGState()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetExtGState (HPDF_Page page,
                                     HPDF_ExtGState ext_gstate);
-</pre>
+</source>
 
 '''Description'''
 
@@ -937,11 +937,11 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetFontAndSize()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetFontAndSize (HPDF_Page  page,
                                       HPDF_Font  font,
                                       HPDF_REAL  size);
-</pre>
+</source>
 '''Description'''
 
 HPDF_Page_SetFontAndSize() sets the type of font and size leading.
@@ -962,9 +962,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetGrayFill()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetGrayFill (HPDF_Page page, HPDF_REAL gray);
-</pre>
+</source>
 
 '''Description'''
 
@@ -985,9 +985,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetGrayStroke()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetGrayStroke (HPDF_Page page, HPDF_REAL gray);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1008,10 +1008,10 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetHorizontalScalling()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetHorizontalScalling (HPDF_Page page,
                                              HPDF_REAL value);
-</pre>
+</source>
 '''Description'''
 
 HPDF_Page_SetHorizontalScalling() sets the horizontal scalling (scaling) for text showing.
@@ -1031,10 +1031,10 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetLineCap()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetLineCap (HPDF_Page     page,
                                   HPDF_LineCap  line_cap);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1072,10 +1072,10 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetLineJoin()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetLineJoin (HPDF_Page      page,
                                    HPDF_LineJoin  line_join);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1110,10 +1110,10 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetLineWidth()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetLineWidth (HPDF_Page page,
                                     HPDF_REAL line_width);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1134,10 +1134,10 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetMiterLimit()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetMiterLimit (HPDF_Page  page,
                                      HPDF_REAL  miter_limit);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1158,12 +1158,12 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetRGBFill()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetRGBFill (HPDF_Page  page,
                                   HPDF_REAL  r,
                                   HPDF_REAL  g,
                                   HPDF_REAL  b);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1184,12 +1184,12 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetRGBStroke()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetRGBStroke  (HPDF_Page  page,
                                      HPDF_REAL  r,
                                      HPDF_REAL  g,
                                      HPDF_REAL  b);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1210,10 +1210,10 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetTextLeading()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetTextLeading (HPDF_Page page,
                                       HPDF_REAL value);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1242,10 +1242,10 @@ Otherwise, returns error code and error-handler is invoked.
 Before and after - HPDF_GMODE_TEXT_OBJECT.
 
 ==HPDF_Page_SetTextRenderingMode()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetTextRenderingMode (HPDF_Page               page,
                                             HPDF_TextRenderingMode  mode);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1296,10 +1296,10 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetTextRise()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetTextRise (HPDF_Page page,
                                    HPDF_REAL value);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1321,10 +1321,10 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetWordSpace()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetWordSpace (HPDF_Page page,
                                     HPDF_REAL value);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1345,9 +1345,9 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ShowText()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_ShowText (HPDF_Page page, const char *text)
-</pre>
+</source>
 
 '''Description'''
 
@@ -1373,10 +1373,10 @@ Otherwise, returns error code and error-handler is invoked.
 [[#HPDF_Page_EndText()|HPDF_Page_EndText()]]
 
 ==HPDF_Page_ShowTextNextLine()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_ShowTextNextLine (HPDF_Page page,
                                         const char *text);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1402,12 +1402,12 @@ Otherwise, returns error code and error-handler is invoked.
 [[#HPDF_Page_EndText()|HPDF_Page_EndText()]]
 
 ==HPDF_Page_ShowTextNextLineEx()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_ShowTextNextLineEx (HPDF_Page    page,
                                           HPDF_REAL    word_space,
                                           HPDF_REAL    char_space,
                                          const char   *text);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1433,9 +1433,9 @@ Otherwise, returns error code and error-handler is invoked.
 [[#HPDF_Page_EndText()|HPDF_Page_EndText()]]
 
 ==HPDF_Page_Stroke()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_Stroke (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1456,12 +1456,12 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_TextOut()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_TextOut (HPDF_Page    page,
                                HPDF_REAL    xpos,
                                HPDF_REAL    ypos,
                               const char   *text);
-</pre>
+</source>
 
 '''Description'''
 
@@ -1488,7 +1488,7 @@ Otherwise, returns error code and error-handler is invoked.
 [[#HPDF_Page_EndText()|HPDF_Page_EndText()]]
 
 ==HPDF_Page_TextRect()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_TextRect (HPDF_Page            page,
                                 HPDF_REAL            left,
                                 HPDF_REAL            top,
@@ -1497,7 +1497,7 @@ HPDF_STATUS HPDF_Page_TextRect (HPDF_Page            page,
                                 const char          *text,
                                 HPDF_TextAlignment   align,
                                 HPDF_UINT           *len);
-</pre>
+</source>
 
 '''Description'''
 
