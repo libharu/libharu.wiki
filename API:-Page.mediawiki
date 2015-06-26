@@ -1,8 +1,8 @@
 ==HPDF_Page_SetWidth()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetWidth (HPDF_Page  page,
                                 HPDF_REAL  value);
-</pre>
+</source>
 
 '''Description'''
 
@@ -25,10 +25,10 @@ HPDF_Page_SetWidth() returns a handle of document object. If it failed, it retur
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 
 ==HPDF_Page_SetHeight()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetHeight (HPDF_Page  page,
                                  HPDF_REAL  value);
-</pre>
+</source>
 
 '''Description'''
 
@@ -51,11 +51,11 @@ HPDF_Page_SetHeight() returns a handle of document object. If it failed, it retu
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 
 ==HPDF_Page_SetSize()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetSize  (HPDF_Page            page,
                                 HPDF_PageSizes       size,
                                 HPDF_PageDirection   direction);
-</pre>
+</source>
 
 '''Description'''
 
@@ -66,7 +66,7 @@ HPDF_Page_SetSize() changes the size and direction of a page to a predefined siz
 ''page'' - Specify the handle of a page object.
 
 ''size'' - Specify a predefined page-size value. The following values are available.
-<pre>
+<source lang="c">
  Value                      Size (mm or inches)    Size (in pixels)
  -------------------------------------------------------------------
  HPDF_PAGE_SIZE_LETTER      8.5 x 11 (inches)         612 x 792
@@ -82,16 +82,16 @@ HPDF_Page_SetSize() changes the size and direction of a page to a predefined siz
  HPDF_PAGE_SIZE_US5x7         5 x 7 (inches)          360 x 504
  HPDF_PAGE_SIZE_COMM10    4.125 x 9.5 (inches)        297 x 684
  -------------------------------------------------------------------
-</pre>
+</source>
 
 ''direction'' - Specify the direction of the page.
-<pre>
+<source lang="c">
  Value                   Description
  -----------------------------------------------------------
  HPDF_PAGE_PORTRAIT      Set the longer value to vertical.
  HPDF_PAGE_LANDSCAPE     Set the longer value to horizontal.
  -----------------------------------------------------------
-</pre>
+</source>
 
 '''Returns'''
 
@@ -129,9 +129,9 @@ HPDF_Page_SetRotate() returns a handle of document object. If it failed, it retu
 * HPDF_PAGE_INVALID_ROTATE_VALUE - An invalid rotation angle was set.
 
 ==HPDF_Page_GetWidth()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetWidth (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -146,9 +146,9 @@ HPDF_Page_GetWidth() gets the width of the page.
 When HPDF_Page_GetWidth() succeed, it returns the width of the page. Otherwise it returns 0.
 
 ==HPDF_Page_GetHeight()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetHeight (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -163,9 +163,9 @@ HPDF_Page_GetHeight() gets the height of a page.
 When HPDF_Page_GetHeight() succeed, it returns the height of a page. Otherwise it returns 0.
 
 ==HPDF_Page_CreateDestination()==
-<pre>
+<source lang="c">
 HPDF_Destination HPDF_Page_CreateDestination (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -185,12 +185,12 @@ HPDF_Page_CreateDestination() returns a handle of the new destination object. If
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 
 ==HPDF_Page_CreateTextAnnot()==
-<pre>
+<source lang="c">
 HPDF_Annotation HPDF_Page_CreateTextAnnot  (HPDF_Page       page,
                                             HPDF_Rect       rect,
                                             const char     *text,
                                             HPDF_Encoder    encoder);
-</pre>
+</source>
 
 '''Description'''
 
@@ -217,11 +217,11 @@ HPDF_Page_CreateTextAnnot() returns a handle of the new annotation object. If it
 * HPDF_INVALID_ENCODER - An invalid encoder handle is specified..
 
 ==HPDF_Page_CreateLinkAnnot()==
-<pre>
+<source lang="c">
 HPDF_Annotation HPDF_Page_CreateLinkAnnot  (HPDF_Page          page,
                                             HPDF_Rect          rect,
                                             HPDF_Destination   dst);
-</pre>
+</source>
 
 '''Description'''
 
@@ -246,11 +246,11 @@ HPDF_Page_CreateLinkAnnot() returns a handle of the new annotation object. If it
 * HPDF_INVALID_DESTINATION - An invalid destination handle is specified.
 
 ==HPDF_Page_CreateURILinkAnnot()==
-<pre>
+<source lang="c">
 HPDF_Annotation HPDF_Page_CreateURILinkAnnot  (HPDF_Page     page,
                                                HPDF_Rect     rect,
                                                const char   *uri);
-</pre>
+</source>
 
 '''Description'''
 
@@ -274,9 +274,9 @@ HPDF_Page_CreateURILinkAnnot() returns a handle of the new annotation object. If
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 
 ==HPDF_Page_TextWidth()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_TextWidth (HPDF_Page page, const char *text);
-</pre>
+</source>
 
 '''Description'''
 
@@ -293,13 +293,13 @@ HPDF_Page_TextWidth() gets the width of the text in current fontsize, character 
 When HPDF_Page_TextWidth() succeed, it returns the width of the text in current fontsize, character spacing and word spacing. Otherwise it returns ZERO and error-handler is called.
 
 ==HPDF_Page_MeasureText()==
-<pre>
+<source lang="c">
 HPDF_UINT HPDF_Page_MeasureText (HPDF_Page    page,
                                 const char   *text,
                                  HPDF_REAL    width,
                                  HPDF_BOOL    wordwrap,
                                  HPDF_REAL   *real_width);
-</pre>
+</source>
 
 '''Description'''
 
@@ -322,9 +322,9 @@ HPDF_Page_MeasureText() calculates the byte length which can be included within 
 When HPDF_Page_Font_MeasureText() succeed, it returns the byte length which can be included within the specified width in current fontsize, character spacing and word spacing. Otherwise it returns ZERO and error-handler is called.
 
 ==HPDF_Page_GetGMode()==
-<pre>
+<source lang="c">
 HPDF_UINT16 HPDF_Page_GetGMode (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -339,9 +339,9 @@ HPDF_Page_GetGMode() gets the current graphics mode.
 When HPDF_Page_GetGMode() succeed, it returns the current graphics mode of the page. Otherwise it returns 0.
 
 ==HPDF_Page_GetCurrentPos()==
-<pre>
+<source lang="c">
 HPDF_Point HPDF_Page_GetCurrentPos (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -357,9 +357,9 @@ An application can invoke HPDF_Page_GetCurrentPos() only when graphics mode is H
 When HPDF_Page_GetCurrentPos() succeed, it returns a HPDF_Point struct indicating the current position for path painting of the page. Otherwise it returns a HPDF_Point struct of {0, 0}.
 
 ==HPDF_Page_GetCurrentTextPos()==
-<pre>
+<source lang="c">
 HPDF_Point HPDF_Page_GetCurrentTextPos (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -375,9 +375,9 @@ An application can invoke HPDF_Page_GetCurrentTextPos() only when graphics mode 
 When HPDF_Page_GetCurrentTextPos() succeed, it returns a HPDF_Point struct indicating the current position for text showing of the page. Otherwise it returns a HPDF_Point struct of {0, 0}.
 
 ==HPDF_Page_GetCurrentFont()==
-<pre>
+<source lang="c">
 HPDF_Font HPDF_Page_GetCurrentFont (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -392,9 +392,9 @@ HPDF_Page_GetCurrentFont() gets the handle of the page's current font.
 When HPDF_Page_GetCurrentFont() succeed, it returns the handle of the page's current font. Otherwise it returns NULL.
 
 ==HPDF_Page_GetCurrentFontSize()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetCurrentFontSize (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -409,9 +409,9 @@ HPDF_Page_GetCurrentFontSize() gets the size of the page's current font.
 When HPDF_Page_GetCurrentFont() succeed, it returns the size of the page's current font. Otherwise it returns 0.
 
 ==HPDF_Page_GetTransMatrix()==
-<pre>
+<source lang="c">
 HPDF_TransMatrix HPDF_Page_GetTransMatrix (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -430,9 +430,9 @@ When HPDF_Page_GetTransMatrix() succeed, it returns a HPDF_TransMatrix struct of
 [[Documentation/API/Graphics|HPDF_Page_Concat()]]
 
 ==HPDF_Page_GetLineWidth()==
-<pre>
+<source lang="c">
 HPDF_Real HPDF_Page_GetLineWidth (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -447,9 +447,9 @@ HPDF_Page_GetLineWidth() gets the current line width of the page.
 When HPDF_Page_GetLineWidth() succeed, it returns the current line width for path painting of the page. Otherwise it returns HPDF_DEF_LINEWIDTH.
 
 ==HPDF_Page_GetLineCap()==
-<pre>
+<source lang="c">
 HPDF_LineCap HPDF_Page_GetLineCap (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -464,9 +464,9 @@ HPDF_Page_GetLineCap() gets the current line cap style of the page.
 When HPDF_Page_GetLineCap() succeed, it returns the current line cap style of the page. Otherwise it returns HPDF_DEF_LINECAP.
 
 ==HPDF_Page_GetLineJoin()==
-<pre>
+<source lang="c">
 HPDF_LineJoin HPDF_Page_GetLineJoin (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -481,9 +481,9 @@ HPDF_Page_GetLineJoin() gets the current line join style of the page.
 When HPDF_Page_GetLineJoin() succeed, it returns the current line join style of the page. Otherwise it returns HPDF_DEF_LINEJOIN.
 
 ==HPDF_Page_GetMiterLimit()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetMiterLimit (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -498,7 +498,7 @@ HPDF_Page_GetMiterLimit() gets the current value of the page's miter limit.
 When HPDF_Page_GetLineJoin() succeed, it returns the current value of the page's miter limit. Otherwise it returns HPDF_DEF_MITERLIMIT.
 
 ==HPDF_Page_GetDash()==
-<pre>
+<source lang="c">
 typedef struct _HPDF_DashMode {
     HPDF_UINT16  ptn[8];
     HPDF_UINT    num_ptn;
@@ -506,7 +506,7 @@ typedef struct _HPDF_DashMode {
 } HPDF_DashMode;
 
 HPDF_DashMode HPDF_Page_GetMiterLimit (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -521,9 +521,9 @@ HPDF_Page_GetMiterLimit() gets the current pattern of the page.
 When HPDF_Page_GetMiterLimit() succeeds, it returns a HPDF_DashMode struct of the current pattern of the page.
 
 ==HPDF_Page_GetFlat()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetMiterLimit (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -538,9 +538,9 @@ HPDF_Page_GetMiterLimit() gets the current value of the page's flatness.
 When HPDF_Page_GetLineJoin() succeed, it returns the current value of the page's miter limit. Otherwise it returns HPDF_DEF_MITERLIMIT.
 
 ==HPDF_Page_GetCharSpace()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetCharSpace (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -555,9 +555,9 @@ HPDF_Page_GetCharSpace() gets the current value of the page's character spacing.
 When HPDF_Page_GetCharSpace() succeed, it returns the current value of the page's character spacing. Otherwise it returns 0.
 
 ==HPDF_Page_GetWordSpace()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetWordSpace (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -572,9 +572,9 @@ HPDF_Page_GetWordSpace() returns the current value of the page's word spacing.
 When HPDF_Page_GetWordSpace() succeed, it returns the current value of the page's word spacing. Otherwise it returns 0.
 
 ==HPDF_Page_GetHorizontalScalling()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetHorizontalScalling (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -589,9 +589,9 @@ HPDF_Page_GetHorizontalScalling() returns the current value of the page's horizo
 When HPDF_Page_GetHorizontalScalling() succeed, it returns the current value of the page's horizontal scalling. Otherwise it returns HPDF_DEF_HSCALING.
 
 ==HPDF_Page_GetTextLeading()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetTextLeading (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -606,9 +606,9 @@ HPDF_Page_GetTextLeading() returns the current value of the page's line spacing.
 When HPDF_Page_GetTextLeading() succeed, it returns the current value of the line spacing. Otherwise it returns 0.
 
 ==HPDF_Page_GetTextRenderingMode()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetTextRenderingMode (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -623,9 +623,9 @@ HPDF_Page_GetTextRenderingMode() returns the current value of the page's text re
 When HPDF_Page_GetTextRenderingMode() succeed, it returns the current value of the text rendering mode. Otherwise it returns 0.
 
 ==HPDF_Page_GetTextRise()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetTextRise (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -640,7 +640,7 @@ HPDF_Page_GetTextRise() returns the current value of the page's text rising.
 When HPDF_Page_GetTextRise() succeed, it returns the current value of the text rising. Otherwise it returns 0.
 
 ==HPDF_Page_GetRGBFill()==
-<pre>
+<source lang="c">
 typedef struct _HPDF_RGBColor {
     HPDF_REAL   r;
     HPDF_REAL   g;
@@ -648,7 +648,7 @@ typedef struct _HPDF_RGBColor {
 } HPDF_RGBColor;
 
 HPDF_RGBColor HPDF_Page_GetRGBFill (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -663,7 +663,7 @@ HPDF_Page_GetRGBFill() returns the current value of the page's filling color. HP
 When HPDF_Page_GetRGBFill() succeed, it returns the current value of the page's filling color. Otherwise it returns {0, 0, 0}.
 
 ==HPDF_Page_GetRGBStroke()==
-<pre>
+<source lang="c">
 typedef struct _HPDF_RGBColor {
     HPDF_REAL   r;
     HPDF_REAL   g;
@@ -671,7 +671,7 @@ typedef struct _HPDF_RGBColor {
 } HPDF_RGBColor;
 
 HPDF_RGBColor HPDF_Page_GetRGBStroke (HPDF_Page page);
-</pre>
+</source>
 '''Description'''
 
 HPDF_Page_GetRGBStroke() returns the current value of the page's stroking color. HPDF_Page_GetRGBStroke() is valid only when the page's stroking color space is HPDF_CS_DEVICE_RGB.
@@ -685,7 +685,7 @@ HPDF_Page_GetRGBStroke() returns the current value of the page's stroking color.
 When HPDF_Page_GetRGBStroke() succeed, it returns the current value of the page's stroking color. Otherwise it returns {0, 0, 0}.
 
 ==HPDF_Page_GetCMYKFill()==
-<pre>
+<source lang="c">
 typedef struct _HPDF_CMYKColor {
     HPDF_REAL   c;
     HPDF_REAL   m;
@@ -694,7 +694,7 @@ typedef struct _HPDF_CMYKColor {
 } HPDF_CMYKColor;
 
 HPDF_CMYKColor HPDF_Page_GetCMYKFill (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -709,7 +709,7 @@ HPDF_Page_GetCMYKFill() returns the current value of the page's filling color. H
 When HPDF_Page_GetCMYKFill() succeed, it returns the current value of the page's filling color. Otherwise it returns {0, 0, 0, 0}.
 
 ==HPDF_Page_GetCMYKStroke()==
-<pre>
+<source lang="c">
 typedef struct _HPDF_CMYKColor {
     HPDF_REAL   c;
     HPDF_REAL   m;
@@ -718,7 +718,7 @@ typedef struct _HPDF_CMYKColor {
 } HPDF_CMYKColor;
 
 HPDF_CMYKColor HPDF_Page_GetCMYKStroke (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -733,9 +733,9 @@ HPDF_Page_GetCMYKStroke() returns the current value of the page's stroking color
 When HPDF_Page_GetCMYKStroke() succeed, it returns the current value of the page's stroking color. Otherwise it returns {0, 0, 0, 0}.
 
 ==HPDF_Page_GetGrayFill()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetGrayFill (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -750,9 +750,9 @@ HPDF_Page_GetGrayFill() returns the current value of the page's filling color. H
 When HPDF_Page_GetGrayFill() succeed, it returns the current value of the page's filling color. Otherwise it returns 0.
 
 ==HPDF_Page_GetGrayStroke()==
-<pre>
+<source lang="c">
 HPDF_REAL HPDF_Page_GetGrayStroke (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -767,9 +767,9 @@ HPDF_Page_GetGrayStroke() returns the current value of the page's stroking color
 When HPDF_Page_GetGrayStroke() succeed, it returns the current value of the page's stroking color. Otherwise it returns 0.
 
 ==HPDF_Page_GetStrokingColorSpace()==
-<pre>
+<source lang="c">
 HPDF_ColorSpace HPDF_Page_GetStrokingColorSpace (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -784,9 +784,9 @@ HPDF_Page_GetStrokingColorSpace() returns the current value of the page's stroki
 When HPDF_Page_GetStrokingColorSpace() succeed, it returns the current value of the page's stroking color space. Otherwise it returns HPDF_CS_EOF.
 
 ==HPDF_Page_GetFillingColorSpace()==
-<pre>
+<source lang="c">
 HPDF_ColorSpace HPDF_Page_GetFillingColorSpace (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -801,9 +801,9 @@ HPDF_Page_GetFillingColorSpace() returns the current value of the page's strokin
 When HPDF_Page_GetFillingColorSpace() succeed, it returns the current value of the page's stroking color space. Otherwise it returns HPDF_CS_EOF.
 
 ==HPDF_Page_GetTextMatrix()==
-<pre>
+<source lang="c">
 HPDF_TransMatrix HPDF_Page_GetTextMatrix (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -818,9 +818,9 @@ HPDF_Page_GetTextMatrix() gets the current text transformation matrix of the pag
 When HPDF_Page_GetTextMatrix() succeed, it returns a HPDF_TransMatrix struct of current text transformation matrix of the page.
 
 ==HPDF_Page_GetGStateDepth()==
-<pre>
+<source lang="c">
 HPDF_UINT HPDF_Page_GetGStateDepth (HPDF_Page page);
-</pre>
+</source>
 
 '''Description'''
 
@@ -835,12 +835,12 @@ HPDF_Page_GetGStateDepth() returns the number of the page's graphics state stack
 When HPDF_Page_GetGStateDepth() succeed, it returns the number of the page's graphics state stack. Otherwise it returns 0.
 
 ==HPDF_Page_SetSlideShow()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_SetSlideShow  (HPDF_Page            page,
                                      HPDF_PageSlideShow   type,
                                      HPDF_REAL            disp_time,
                                      HPDF_REAL            trans_time);
-</pre>
+</source>
 
 '''Description'''
 
@@ -877,10 +877,10 @@ HPDF_Page_SetSlideShow() configures the setting for slide transition of the page
 When HPDF_Page_SetSlideShow() succeed, it returns HPDF_OK, otherwise it returns error code and error-handler is invoked.
 
 ==HPDF_Page_New_Content_Stream()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_New_Content_Stream  (HPDF_Page  page,
                                            HPDF_Dict* new_stream);
-</pre>
+</source>
 
 '''Description'''
 
@@ -900,10 +900,10 @@ The use case is when you need to place a considerable amount of identical conten
 When HPDF_Page_New_Content_Stream() succeed, it returns HPDF_OK, otherwise it returns an error code.
 
 ==HPDF_Page_Insert_Shared_Content_Stream()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Page_Insert_Shared_Content_Stream  (HPDF_Page  page,
                                                      HPDF_Dict* shared_stream);
-</pre>
+</source>
 
 '''Description'''
 
