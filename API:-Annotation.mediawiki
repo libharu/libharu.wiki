@@ -1,8 +1,8 @@
 ==HPDF_LinkAnnot_SetHighlightMode()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_LinkAnnot_SetHighlightMode (HPDF_Annotation         annot,
                                              HPDF_AnnotHighlightMode mode);
-</pre>
+</source>
 
 '''Description'''
 
@@ -38,12 +38,12 @@ Otherwise, returns error code and error-handler is invoked.
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 
 ==HPDF_LinkAnnot_SetBorderStyle()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_LinkAnnot_SetBorderStyle  (HPDF_Annotation  annot,
                                             HPDF_REAL        width,
                                             HPDF_UINT16      dash_on,
                                             HPDF_UINT16      dash_off);
-</pre>
+</source>
 
 '''Description'''
 
@@ -66,10 +66,10 @@ Returns HPDF_OK on success. Otherwise, returns error code and error-handler is i
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 
 ==HPDF_TextAnnot_SetIcon()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_TextAnnot_SetIcon  (HPDF_Annotation   annot,
                                      HPDF_AnnotIcon    icon);
-</pre>
+</source>
 
 '''Description'''
 
@@ -99,10 +99,10 @@ Otherwise, returns error code and error-handler is invoked.
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 
 ==HPDF_TextAnnot_SetOpened()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_TextAnnot_SetOpened (HPDF_Annotation annot,
                                       HPDF_BOOL       open);
-</pre>
+</source>
 
 '''Description'''
 
@@ -124,14 +124,14 @@ Otherwise, returns error code and error-handler is invoked.
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 
 ==HPDF_Annotation_SetBorderStyle()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Annotation_SetBorderStyle (HPDF_Annotation  annot,
                                             HPDF_BSSubtype   subtype,
                                             HPDF_REAL        width,
                                             HPDF_UINT16      dash_on,
                                             HPDF_UINT16      dash_off,
                                             HPDF_UINT16      dash_phase);
-</pre>
+</source>
 
 '''Description'''
 
