@@ -1,7 +1,7 @@
 ==HPDF_Encoder_GetType()==
-<pre>
+<source lang="c">
 HPDF_EncoderType HPDF_Encoder_GetType (HPDF_Encoder encoder);
-</pre>
+</source>
 
 '''Description'''
 
@@ -32,11 +32,11 @@ HPDF_Encoder_GetType() returns one of the following values.
 |}
 
 ==HPDF_Encoder_GetByteType()==
-<pre>
+<source lang="c">
 HPDF_ByteType HPDF_Encoder_GetByteType  (HPDF_Encoder    encoder,
                                          const char     *text,
                                          HPDF_UINT       index);
-</pre>
+</source>
 
 '''Description'''
 
@@ -67,10 +67,10 @@ HPDF_Encoder_GetByteType() returns one of the following values.
 |}
 
 ==HPDF_Encoder_GetUnicode()==
-<pre>
+<source lang="c">
 HPDF_UNICODE HPDF_Encoder_GetUnicode  (HPDF_Encoder   encoder,
                                        HPDF_UINT16    code);
-</pre>
+</source>
 
 '''Description'''
 
@@ -86,9 +86,9 @@ HPDF_Encoder_GetUnicode() converts a specified character code to unicode.
 HPDF_Encoder_GetUnicode() returns one of the following values.
 
 ==HPDF_Encoder_GetWritingMode()==
-<pre>
+<source lang="c">
 HPDF_WritingMode HPDF_Encoder_GetWritingMode (HPDF_Encoder encoder);
-</pre>
+</source>
 
 '''Description'''
 
