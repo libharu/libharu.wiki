@@ -1,10 +1,10 @@
 __FORCETOC__
 
 ==HPDF_Outline_SetOpened()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Outline_SetOpened  (HPDF_Outline  outline,
                                      HPDF_BOOL     opened);
-</pre>
+</source>
 
 '''Description'''
 
@@ -25,10 +25,10 @@ When HPDF_Outline_SetOpened() succeed, it returns HPDF_OK. Otherwise it returns 
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 
 ==HPDF_Outline_SetDestination()==
-<pre>
+<source lang="c">
 HPDF_STATUS HPDF_Outline_SetDestination (HPDF_Outline      outline,
                                          HPDF_Destination  dst);
-</pre>
+</source>
 
 '''Description'''
 
