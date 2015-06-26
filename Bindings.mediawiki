@@ -13,11 +13,15 @@ On UNIX platform, exconf.rb is available. The installation process is as follows
 
 2. Change directory to "libharu-X.X.X/if/ruby" and run extconf.rb.
 
+<source lang="bash">
  ruby extconf.rb
+</source>
 
 3. Then invoke "make install" command.
 
+<source lang="bash">
  make install
+</source>
 
 ==Delphi/Free Pascal==
 The interface files for Delphi/Free Pascal is in "if/delphi" directory.
@@ -38,7 +42,7 @@ There are some example programs in demo directory. The steps to run the demonstr
 
 2. Compile and run demo programs. (Don't forget to compile hpdf.cs together.)
 
-<pre>
+<source lang="bash">
 csc /out:FontDemo.exe FontDemo.cs ..\hpdf.cs
 FontDemo.exe
 
@@ -65,7 +69,7 @@ RawImageDemo.exe
 
 csc /out:TextDemo.exe TextDemo.cs ..\hpdf.cs
 TextDemo.exe
-</pre>
+</source>
 
 Because I do not know the Visual studio well, I do not explain usage on Visual Studio here.
 
