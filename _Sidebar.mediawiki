@@ -1,0 +1,22 @@
+=libHaru Documentation=
+
+# [[Installation|Installation instructions]]
+# [[Usage examples|Using the library]]
+# [[Internal structures|Internal handles]]
+# [[Error handling|Error handling]]
+# [[Graphics|Graphics]]
+# [[Fonts|Fonts]]
+# [[Encodings|Encodings]]
+# API reference
+## [[API: Document|Document Handling]]
+## [[API: Page|Page Handling]]
+## [[API: Graphics|Graphics]]
+## [[API: Fonts|Font Handling]]
+## [[API: Encodings|Encoding]]
+## [[API: Annotation|Annotation]]
+## [[API: Outline|Outline]]
+## [[API: Destination|Destination]]
+## [[API: Image|Image]]
+# [[Examples|Examples]]
+# [[Bindings|Bindings for other programming languages]]
+# [[Links|Useful links]]
