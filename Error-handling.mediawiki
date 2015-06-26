@@ -34,22 +34,22 @@ NOTE: Once an error code is set, some IO processing functions are blocked. There
 
 You can define a user-defined error handler which is invoked when an error occurs.
 The definition of an error handler is as follows:
-<pre>
+<source lang="c">
 #include "hpdf_types.h"
 
 typedef void (*HPDF_Error_Handler)  (HPDF_STATUS   error_no,
                                      HPDF_STATUS   detail_no,
                                      void         *user_data);
-</pre>
+</source>
 
 When you build Haru as a shared library in Windows environment, the definition of an error handler is as follows:
-<pre>
+<source lang="c">
 #include "hpdf_types.h"
 
 typedef void (__stdcall *HPDF_Error_Handler) (HPDF_STATUS  error_no,
                                               HPDF_STATUS  detail_no,
                                               void        *user_data);
-</pre>
+</source>
 
 =Effective usage of a user-defined error handler=
 
@@ -59,16 +59,16 @@ You can perform error processing effectively by using an error handler.
 
 C language does not directly support exception handling, but by emulating exception handling with setjmp / longjmp, error handling becomes simple.
 
-<pre>
+<source lang="c">
 void error_handler (HPDF_STATUS error_no, HPDF_STATUS detail_no, void *user_data)
 {
     printf ("ERROR: error_no=%04X, detail_no=%d\n",
       (unsigned int) error_no, (int) detail_no);
     longjmp (env, 1); /* invoke longjmp() on error */
 }
-</pre>
+</source>
 
-<pre>
+<source lang="c">
 int main ()
 {
     HPDF_Doc pdf;
@@ -90,21 +90,21 @@ int main ()
     HPDF_Free (pdf);
     return 0;
 }
-</pre>
+</source>
 
 ==The typical usage of error handler with C++==
 
 C++ directly supports an exception handling. Error processing becomes simple by throwing an exception when an error has occurred.
-<pre>
+<source lang="c">
 void error_handler (HPDF_STATUS error_no, HPDF_STATUS detail_no, void *user_data)
 {
     printf ("ERROR: error_no=%04X, detail_no=%d\n",
       (unsigned int) error_no, (int) detail_no);
     throw std::exception (); /* throw exception on error */
 }
-</pre>
+</source>
 
-<pre>
+<source lang="c">
 int main ()
 {
     HPDF_Doc pdf = HPDF_New (error_handler, NULL); /* set error-handler */
@@ -125,7 +125,7 @@ int main ()
     return 0;
     }
 }
-</pre>
+</source>
 
 ==Other programing languages==
 
