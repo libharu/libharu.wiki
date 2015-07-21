@@ -1536,4 +1536,5 @@ Before and after - HPDF_GMODE_TEXT_OBJECT.
 '''Return Value'''
 
 Returns HPDF_OK on success.
+Returns HPDF_PAGE_INSUFFICIENT_SPACE on success but whole text doesn't fit into declared space.
 Otherwise, returns error code and error-handler is invoked.
