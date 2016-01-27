@@ -1235,7 +1235,31 @@ Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_SetTextMatrix()==
 
-?????
+<source lang="c">
+HPDF_Page_SetTextMatrix(HPDF_Page page, HPDF_REAL a, HPDF_REAL b, HPDF_REAL c, HPDF_REAL d, 
+HPDF_REAL x, HPDF_REAL y)
+</source>
+
+'''Description'''
+
+<code>HPDF_Page_SetTextMatrix</code> sets a transformation matrix for text to be drawn in using <code>HPDF_Page_ShowText()</code>.
+
+'''Parameters'''
+
+''page'' - The handle of a page object<br>
+''a'' - The horizontal rotation of the text.  Typically expressed as cosine(Angle)<br>
+''b'' - The vertical rotation of the text.  Typically expressed as sine(Angle)<br>
+''c, d'' - ?? Appear to be controlling offset adjustments after text drawn ???<br>
+''x'' - The page x coordinate<br>
+''y'' - The page y coordinate<br>
+
+If the parameter a or d is zero, then the parameters b or c cannot be zero.
+
+Text is typically output using the <code>HPDF_Page_ShowText()</code> function. The function <code>HPDF_Page_TextRect()</code> does not use the active text matrix.
+
+'''Return Value'''
+
+Returns HPDF_OK on success, otherwise an error code
 
 '''Graphics Mode'''
 
