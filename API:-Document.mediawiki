@@ -848,7 +848,7 @@ HPDF_GetEncoder() gets the handle of an encoder object by specified encoding nam
 '''Parameters'''
 
 ''pdf'' - The handle of a document object.<br>
-''encoding_name'' - A valid encoding name. (See [[Documentation/Encodings]])
+''encoding_name'' - A valid encoding name. (See [[Encodings]])
 
 '''Return Value'''
 
@@ -892,7 +892,7 @@ HPDF_SetCurrentEncoder() sets the current encoder for the document.
 '''Parameters'''
 
 ''pdf'' - The handle of a document object.<br>
-''encoding_name'' - The name of an encoding. (See [[Documentation/Encodings]])
+''encoding_name'' - The name of an encoding. (See [[Encodings]])
 
 '''Return Value'''
 
