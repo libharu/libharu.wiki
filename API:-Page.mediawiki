@@ -505,12 +505,12 @@ typedef struct _HPDF_DashMode {
     HPDF_UINT    phase;
 } HPDF_DashMode;
 
-HPDF_DashMode HPDF_Page_GetMiterLimit (HPDF_Page page);
+HPDF_DashMode HPDF_Page_GetDash (HPDF_Page page);
 </source>
 
 '''Description'''
 
-HPDF_Page_GetMiterLimit() gets the current pattern of the page.
+HPDF_Page_GetDash() gets the current pattern of the page.
 
 '''Parameters'''
 
@@ -518,16 +518,16 @@ HPDF_Page_GetMiterLimit() gets the current pattern of the page.
 
 '''Returns'''
 
-When HPDF_Page_GetMiterLimit() succeeds, it returns a HPDF_DashMode struct of the current pattern of the page.
+When HPDF_Page_GetDash() succeeds, it returns a HPDF_DashMode struct of the current pattern of the page.
 
 ==HPDF_Page_GetFlat()==
 <source lang="c">
-HPDF_REAL HPDF_Page_GetMiterLimit (HPDF_Page page);
+HPDF_REAL HPDF_Page_GetFlat (HPDF_Page page);
 </source>
 
 '''Description'''
 
-HPDF_Page_GetMiterLimit() gets the current value of the page's flatness.
+HPDF_Page_GetFlat() gets the current value of the page's flatness.
 
 '''Parameters'''
 
@@ -535,7 +535,7 @@ HPDF_Page_GetMiterLimit() gets the current value of the page's flatness.
 
 '''Returns'''
 
-When HPDF_Page_GetLineJoin() succeed, it returns the current value of the page's miter limit. Otherwise it returns HPDF_DEF_MITERLIMIT.
+When HPDF_Page_GetFlat() succeed, it returns the current value of the page's flatness. Otherwise it returns         HPDF_DEF_FLATNESS.
 
 ==HPDF_Page_GetCharSpace()==
 <source lang="c">
