@@ -751,8 +751,7 @@ HPDF_STATUS HPDF_Page_MoveToNextLine (HPDF_Page page);
 
 '''Description'''
 
-HPDF_Page_MoveToNextLine().
-XXX
+HPDF_Page_MoveToNextLine() moves current position for the text showing depending on current text showing point and text leading. The new position is calculated with current text transition matrix.
 
 '''Parameters'''
 
@@ -760,7 +759,7 @@ XXX
 
 '''Return Value'''
 
-XXX
+Returns HPDF_OK on success. Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Rectangle()==
 <source lang="c">
