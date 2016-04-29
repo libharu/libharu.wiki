@@ -76,7 +76,7 @@ HPDF_Page_SetSize() changes the size and direction of a page to a predefined siz
  HPDF_PAGE_SIZE_A5          148 x 210 (mm)        419.528 x 595.276
  HPDF_PAGE_SIZE_B4          250 x 353 (mm)        708.661 x 1000.63
  HPDF_PAGE_SIZE_B5          176 x 250 (mm)        498.898 x 708.661
- HPDF_PAGE_SIZE_EXECUTIVE  7.25 x 10.5 (inches)      522 x 756
+ HPDF_PAGE_SIZE_EXECUTIVE  7.25 x 10.5 (inches)       522 x 756
  HPDF_PAGE_SIZE_US4x6         4 x 6 (inches)          288 x 432
  HPDF_PAGE_SIZE_US4x8         4 x 8 (inches)          288 x 576
  HPDF_PAGE_SIZE_US5x7         5 x 7 (inches)          360 x 504
