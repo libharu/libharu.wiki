@@ -1,6 +1,6 @@
 ==Introduction==
 
-So far, libharu provides bindings for Ruby, Delphi/Free Pascal, Lua and C#(Microsoft .NET platform).
+So far, libharu provides bindings for Ruby, Delphi/Free Pascal, Lua, C#(Microsoft .NET platform) and Swift.
 
 If you wrote bindings for other programing languages, please let us know.
 
@@ -93,3 +93,7 @@ hpdf.js is port of libharu to JavaScript: [https://github.com/manuels/hpdf.js]
 ==Lua==
 
 LuaHPDF is a binding of libharu to Lua: http://luahpdf.colloquiki.com/
+
+==Swift==
+
+SwiftyHaru wraps libharu in a safe object-oriented manner, letting you use the full power of the Swift programming language to create PDF documents. 
