@@ -96,4 +96,4 @@ LuaHPDF is a binding of libharu to Lua: http://luahpdf.colloquiki.com/
 
 ==Swift==
 
-SwiftyHaru wraps libharu in a safe object-oriented manner, letting you use the full power of the Swift programming language to create PDF documents. 
+SwiftyHaru wraps libharu in a safe object-oriented manner, letting you use the full power of the Swift programming language to create PDF documents. https://github.com/WeirdMath/SwiftyHaru
