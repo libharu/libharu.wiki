@@ -3,7 +3,7 @@ font_demo.c is a program which shows list of bese14fonts.
 * [http://libharu.org/demo/font_demo.c show source code (c)]
 * [http://libharu.org/demo/font_demo.rb show source code(ruby)]
 * [http://libharu.org/demo/FontDemo.cs show source code(c#)]
-* [https://github.com/WeirdMath/SwiftyHaru/blob/dev/Demo/FontDemo.playground/Contents.swift show source code (Swift)]
+* [https://github.com/WeirdMath/SwiftyHaru/blob/dev/Demo/Demo.playground/Pages/Fonts.xcplaygroundpage/Contents.swift show source code (Swift)]
 * [http://libharu.org/demo/font_demo.pdf show pdf]
 
 http://libharu.org/figures/font_demo.png
@@ -14,7 +14,7 @@ line_demo.c is a program which shows various line graphics.
 * [http://libharu.org/demo/line_demo.rb show source code(ruby)]
 * [http://libharu.org/demo/LineDemo.dpr show source code(Delphi/Free Pascal)]
 * [http://libharu.org/demo/LineDemo.cs show source code(c#)]
-* [https://github.com/WeirdMath/SwiftyHaru/blob/dev/Demo/LineDemo.playground/Contents.swift show source code (Swift)]
+* [https://github.com/WeirdMath/SwiftyHaru/blob/dev/Demo/Demo.playground/Pages/Lines.xcplaygroundpage/Contents.swift show source code (Swift)]
 * [http://libharu.org/demo/line_demo.pdf show pdf]
 
 http://libharu.org/figures/line_demo.png
@@ -71,7 +71,7 @@ permission.c
 arc_demo is a program which shows how to use arc and circle functions.
 * [http://libharu.org/demo/arc_demo.c show source code]
 * [http://libharu.org/demo/arc_demo.rb show source code(ruby)]
-* [https://github.com/WeirdMath/SwiftyHaru/blob/dev/Demo/ArcDemo.playground/Contents.swift show source code (Swift)]
+* [https://github.com/WeirdMath/SwiftyHaru/blob/dev/Demo/Demo.playground/Pages/Arcs.xcplaygroundpage/Contents.swift show source code (Swift)]
 * [http://libharu.org/demo/arc_demo.pdf show pdf file]
 
 
@@ -80,6 +80,7 @@ ttfont_demo shows how to load and use TrueType font.
 This program uses the font named Penguin Attack written by Dustin Norlander(http://www.dustismo.com/)
 * [http://libharu.org/demo/ttfont_demo_jp.c show source code]
 * [http://libharu.org/demo/ttfont_demo.rb show source code(ruby)]
+* [https://github.com/WeirdMath/SwiftyHaru/blob/dev/Demo/Demo.playground/Pages/TrueType%20Fonts.xcplaygroundpage/Contents.swift show source code (Swift)]
 * [http://libharu.org/demo/ttfont_demo.pdf show pdf file]
 
 http://libharu.org/figures/tt_font.png
@@ -132,5 +133,5 @@ http://libharu.org/figures/character_map.png
 ===grid_sheet.c===
 grid_sheet is a program which uses to design a report. A positioning works becomes easy by overlaying a page with this grid sheet (See text_demo2.c).
 * [http://libharu.org/demo/grid_sheet.c show source code]
-* [https://github.com/WeirdMath/SwiftyHaru/blob/dev/Demo/GridSheet.playground/Contents.swift show source code (Swift)]
+* [https://github.com/WeirdMath/SwiftyHaru/blob/dev/Demo/Demo.playground/Pages/Grid%20Sheet.xcplaygroundpage/Contents.swift show source code (Swift)]
 * [http://libharu.org/demo/grid_sheet.pdf show pdf file]
