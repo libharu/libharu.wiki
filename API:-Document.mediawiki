@@ -519,8 +519,6 @@ Otherwise, it returns NULL and error-handler is called.
 * HPDF_FAILD_TO_ALLOC_MEM - Memory allocation failed.
 * HPDF_INVALID_PAGE - An invalid page handle was set.
 
-=Font Handling=
-
 ==HPDF_AddPageLabel()==
 <source lang="c">
 HPDF_STATUS HPDF_AddPageLabel (HPDF_Doc            pdf,
@@ -573,6 +571,8 @@ Result in a document with pages labeled :
 <source lang="c">
 i, ii, iii, iv, 1, 2, 3, A-8, A-9, ...
 </source>
+
+=Font Handling=
 
 ==HPDF_GetFont()==
 <source lang="c">
