@@ -319,7 +319,7 @@ HPDF_Page_MeasureText() calculates the byte length which can be included within 
 
 '''Returns'''
 
-When HPDF_Page_Font_MeasureText() succeed, it returns the byte length which can be included within the specified width in current fontsize, character spacing and word spacing. Otherwise it returns ZERO and error-handler is called.
+When HPDF_Page_MeasureText() succeed, it returns the byte length which can be included within the specified width in current fontsize, character spacing and word spacing. Otherwise it returns ZERO and error-handler is called.
 
 ==HPDF_Page_GetGMode()==
 <source lang="c">
