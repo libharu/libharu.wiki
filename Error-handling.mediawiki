@@ -27,6 +27,7 @@ This is because the failing function cannot find the document object for storing
 
 In addition, some functions also set a detailed error code.
 HPDF_GetErrorDetail() returns the detailed error code.
+This detailed error code can be salvaged by using strerror(), or the platform equivalent to find out about the underlying system call that failed.
 
 NOTE: Once an error code is set, some IO processing functions are blocked. Therefore, HPDF_ResetError() must be invoked to resume program.
 
