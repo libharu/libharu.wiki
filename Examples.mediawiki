@@ -23,6 +23,7 @@ http://libharu.org/figures/line_demo.png
 text_demo.c is a program which show various way of text showing.
 * [http://libharu.org/demo/text_demo.c show source code]
 * [http://libharu.org/demo/TextDemo.cs show source code(c#)]
+* [https://github.com/WeirdMath/SwiftyHaru/blob/dev/Demo/Demo.playground/Pages/Text.xcplaygroundpage/Contents.swift show source code (Swift)]
 * [http://libharu.org/demo/text_demo.pdf show pdf]
 
 http://libharu.org/figures/text_demo.png
