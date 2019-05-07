@@ -29,7 +29,7 @@ There are several kinds of makefile, for every compiler, in the script directory
 Build the library with an appropriate makefile.
 
 1. Microsoft VC++ Compiler
- nmake -f script/Makefile.msvc
+ NMAKE -f script/Makefile.msvc
 
 2. Borland C++
  make -f script/Makefile.bcc
