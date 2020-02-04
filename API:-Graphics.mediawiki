@@ -527,8 +527,27 @@ Returns HPDF_OK on success.
 Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_ExecuteXObject()==
+<source lang="c">
+HPDF_STATUS HPDF_Page_ExecuteXObject (HPDF_Page page, HPDF_XObject obj);
+</source>
 
-Please edit this section if you have used and understand this function.
+'''Description'''
+
+Draws the XObject using the current graphics context. This is used by HPDF_Page_DrawImage() to draw the HPDF_Image by first calling HPDF_Page_GSave() and HPDF_Page_Concat() and then calling HPDF_Page_GRestore() after HPDF_Page_ExecuteXObject(). It could be used manually to rotate an image.
+
+'''Parameters'''
+
+''page'' - The handle of a page object.<br>
+''obj'' - The handle of a xobject like an image.
+
+'''Graphics Mode'''
+
+Before and after - HPDF_GMODE_PAGE_DESCRIPTION
+
+'''Return Value'''
+
+Returns HPDF_OK on success.
+Otherwise, returns error code and error-handler is invoked.
 
 ==HPDF_Page_Fill()==
 <source lang="c">
