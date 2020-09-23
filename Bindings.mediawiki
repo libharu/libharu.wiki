@@ -9,7 +9,7 @@ On UNIX platform, exconf.rb is available. The installation process is as follows
 
 1. Build libharu. (See [[Documentation/Install]] chapter)
 
-{{note|In linux platform, adding -fPIC option on cflags is recommended for the performance improvement.}}
+Note: In linux platform, adding -fPIC option on cflags is recommended for the performance improvement.
 
 2. Change directory to "libharu-X.X.X/if/ruby" and run extconf.rb.
 
@@ -73,8 +73,8 @@ TextDemo.exe
 
 Because I do not know the Visual studio well, I do not explain usage on Visual Studio here.
 
-{{note|libhpdf.dll is required to run the program which uses C# interface for libharu.
-I tested this interface only in Microsoft .NET Framework SDK 1.1.}}
+Note: libhpdf.dll is required to run the program which uses C# interface for libharu.
+I tested this interface only in Microsoft .NET Framework SDK 1.1.
 
 ==PHP==
 
