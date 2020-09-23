@@ -194,9 +194,9 @@ After HPDF_ReadFromStream() is executed, the number of bytes read is set into "s
 
 '''Return Value'''
 
-When  HPDF_ReadFromStream() succeeds, it returns HPDF_OK or HPDF_STREAM_EOF. Otherwise, it returns error-code and error-handler is invoked.
+When  HPDF_ReadFromStream() succeeds, it returns HPDF_OK or HPDF_STREAM_EOF. Otherwise, it returns error-code and error-handler is invoked.   
 
-{{note|Even if the result of HPDF_ReadFromStream() is HPDF_EOF, if the value of size parameter is more than 0, data is read into the buffer.}}
+NOTE: Even if the result of HPDF_ReadFromStream() is HPDF_EOF, if the value of size parameter is more than 0, data is read into the buffer.
 
 '''Error codes'''
 
@@ -269,6 +269,7 @@ When  HPDF_SaveToFile() succeeds, it returns HPDF_OK. Otherwise, it returns erro
 '''Error codes'''
 
 * HPDF_INVALID_DOCUMENT - An invalid document handle is set.
+
 
 ==HPDF_GetError()==
 <source lang="c">
