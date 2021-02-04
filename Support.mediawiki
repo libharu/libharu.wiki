@@ -6,6 +6,6 @@
 
 '''Official language''': English
 
-You can subscribe to the list without creating a Google account by sending an empty email to '''libharu+subscribe@googlegroups.com''' (and unsubscribe using '''libharu+unsubscribe@googlegroups.com''').
+You can subscribe to the list <s>without creating a Google account</s> by sending an empty email to '''libharu+subscribe@googlegroups.com''' (and unsubscribe using '''libharu+unsubscribe@googlegroups.com''').
 
 Please keep in mind that the list is premoderated and it might take some time for your messages to get there (all new users and their messages are checked manually).
