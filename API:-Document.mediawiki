@@ -668,7 +668,7 @@ When HPDF_LoadTTFontFromFile() succeeds, it returns the name of a font. Otherwis
 
 ==HPDF_LoadTTFontFromFile2()==
 <source lang="c">
-HPDF_STATUS HPDF_LoadTTFontFromFile2 (HPDF_Doc     pdf,
+const char* HPDF_LoadTTFontFromFile2 (HPDF_Doc     pdf,
                                       const char  *file_name,
                                       HPDF_UINT    index,
                                       HPDF_BOOL    embedding);
