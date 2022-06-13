@@ -271,7 +271,7 @@ HPDF_STATUS HPDF_Page_CurveTo  (HPDF_Page    page,
 
 HPDF_Page_CurveTo() appends a Bézier curve to the current path using the control points (x1, y1) and (x2, y2) and (x3, y3), then sets the current point to (x3, y3).
 
-http://libharu.org/figures/figure20.png
+[[http://libharu.org/figures/figure20.png]]
 
 '''Parameters'''
 
@@ -300,7 +300,7 @@ HPDF_STATUS HPDF_Page_CurveTo2  (HPDF_Page    page,
 
 HPDF_Page_CurveTo2() appends a Bézier curve to the current path using the current point and (x2, y2) and (x3, y3) as control points. Then, the current point is set to (x3, y3).
 
-http://libharu.org/figures/figure21.png
+[[http://libharu.org/figures/figure21.png]]
 
 '''Parameters'''
 
@@ -330,7 +330,7 @@ HPDF_STATUS HPDF_Page_CurveTo3  (HPDF_Page    page,
 HPDF_Page_CurveTo3() appends a Bézier curve to the current path using two spesified points.
 The point (x1, y1) and the point (x3, y3) are used as the control points for a Bézier curve and current point is moved to the point (x3, y3)
 
-http://libharu.org/figures/figure22.png
+[[http://libharu.org/figures/figure22.png]]
 
 '''Parameters'''
 
@@ -903,16 +903,16 @@ HPDF_Page_SetDash() sets the dash pattern for lines in the page.
 '''Examples'''
 
 * dash_ptn = NULL, num_elem = 0, phase = 0 (default for new page)
-http://libharu.org/figures/figure16.png
+[[http://libharu.org/figures/figure16.png]]
 
 * dash_ptn = [3], num_elem = 1, phase = 1
-http://libharu.org/figures/figure17.png
+[[http://libharu.org/figures/figure17.png]]
 
 * dash_ptn = [7, 3], num_elem = 2, phase = 2
-http://libharu.org/figures/figure18.png
+[[http://libharu.org/figures/figure18.png]]
 
 * dash_ptn = [8, 7, 2, 7], num_elem = 4, phase = 0
-http://libharu.org/figures/figure19.png
+[[http://libharu.org/figures/figure19.png]]
 
 '''Parameters'''
 
@@ -1068,15 +1068,15 @@ HPDF_Page_SetLineCap() sets the shape to be used at the ends of lines.
 !Description
 |-
 |HPDF_BUTT_END
-|http://libharu.org/figures/figure10.png
+|[[http://libharu.org/figures/figure10.png]]
 |Line is squared off at path endpoint.
 |-
 |HPDF_ROUND_END
-|http://libharu.org/figures/figure11.png
+|[[http://libharu.org/figures/figure11.png]]
 |End of line becomes a semicircle whose center is at path endpoint.
 |-
 |HPDF_PROJECTING_SCUARE_END
-|http://libharu.org/figures/figure12.png
+|[[http://libharu.org/figures/figure12.png]]
 |Line continues beyond endpoint, goes on half the endpoint stroke width.
 |}
 
@@ -1109,13 +1109,13 @@ HPDF_Page_SetLineJoin() Sets the line join style in the page.
 !sample
 |-
 |HPDF_MITER_JOIN (default)
-|http://libharu.org/figures/figure13.png
+|[[http://libharu.org/figures/figure13.png]]
 |-
 |HPDF_ROUND_JOIN
-|http://libharu.org/figures/figure14.png
+|[[http://libharu.org/figures/figure14.png]]
 |-
 |HPDF_BEVEL_JOIN
-|http://libharu.org/figures/figure15.png
+|[[http://libharu.org/figures/figure15.png]]
 |}
 
 '''Graphics Mode'''
@@ -1304,25 +1304,25 @@ The initial value of text rendering mode is HPDF_FILL.
 !Sample
 |-
 |HPDF_FILL
-|http://libharu.org/figures/figure23.png
+|[[http://libharu.org/figures/figure23.png]]
 |-
 |HPDF_STROKE
-|http://libharu.org/figures/figure24.png
+|[[http://libharu.org/figures/figure24.png]]
 |-
 |HPDF_FILL_THEN_STROKE
-|http://libharu.org/figures/figure25.png
+|[[http://libharu.org/figures/figure25.png]]
 |-
 |HPDF_INVISIBLE
 |
 |-
 |HPDF_FILL_CLIPPING
-|http://libharu.org/figures/figure26.png
+|[[http://libharu.org/figures/figure26.png]]
 |-
 |HPDF_STROKE_CLIPPING
-|http://libharu.org/figures/figure27.png
+|[[http://libharu.org/figures/figure27.png]]
 |-
 |HPDF_FILL_STROKE_CLIPPING
-|http://libharu.org/figures/figure28.png
+|[[http://libharu.org/figures/figure28.png]]
 |-
 |HPDF_CLIPPING
 |
