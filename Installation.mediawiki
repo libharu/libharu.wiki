@@ -18,6 +18,10 @@ The default install paths are /usr/local/include and /usr/local/lib directories.
  make
  make install
 
+=macOS=
+
+ brew install libharu
+
 =Windows (except cygwin/MSYS)=
 
 Unpack the libharu package, using the command prompt.
