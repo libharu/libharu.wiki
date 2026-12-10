@@ -1260,18 +1260,19 @@ HPDF_REAL x, HPDF_REAL y)
 
 '''Description'''
 
-<code>HPDF_Page_SetTextMatrix</code> sets a transformation matrix for text to be drawn in using <code>HPDF_Page_ShowText()</code>.
+<code>HPDF_Page_SetTextMatrix</code> sets a transformation matrix for text to be drawn in using <code>HPDF_Page_ShowText()</code>. The parameters are the entries of a standard 2D affine transformation matrix. For rotation use the parameters needed to form a [https://en.wikipedia.org/wiki/Rotation_matrix rotation matrix]. Note that PDF considers points as row vectors, not column vectors, so the matrix is the transpose of the usual mathematical form.
 
 '''Parameters'''
 
 ''page'' - The handle of a page object<br>
-''a'' - The horizontal rotation of the text.  Typically expressed as cosine(Angle)<br>
-''b'' - The vertical rotation of the text.  Typically expressed as sine(Angle)<br>
-''c, d'' - ?? Appear to be controlling offset adjustments after text drawn ???<br>
+''a'' - The element in the first row and column of the matrix<br>
+''b'' - The element in the first row and second column of the matrix<br>
+''c'' - The element in the second row and first column of the matrix<br>
+''d'' - The element in the second row and column of the matrix<br>
 ''x'' - The page x coordinate<br>
 ''y'' - The page y coordinate<br>
 
-If the parameter a or d is zero, then the parameters b or c cannot be zero.
+The matrix must not be singular, since that would flatten the text onto a line or a point. The function returns HPDF_INVALID_PARAMETER if at least one of ''a'', ''d'' is zero '''and''' at least one of ''b'', ''c'' is zero. This check does not catch every singular matrix, so if text appears flattened or invisible, check that a·d − b·c is not zero. 
 
 Text is typically output using the <code>HPDF_Page_ShowText()</code> function. The function <code>HPDF_Page_TextRect()</code> does not use the active text matrix.
 
